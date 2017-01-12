@@ -37,4 +37,29 @@ ImageView的Scaletype决定了图片在View上显示时的样子，如进行何�
 3. setScaleType(ImageView.ScaleType.CENTER_INSIDE);
 将图片的内容完整居中显示，通过按比例缩小或原来的size使得图片长/宽等于或小于View的长/宽 
 
+FIT_CENTER 
+用Matrix.ScaleToFit.CENTER来拉伸图片。
+Matrix.ScaleToFit.CENTER：等比缩放，确保原图会整个放在View内，宽高至少有一个适配容器宽高，居中显示。
+
+FIT_END 
+用Matrix.ScaleToFit.END来拉伸图片。
+Matrix.ScaleToFit.END：同上，底部显示。
+
+FIT_START 
+用Matrix.ScaleToFit.START来拉伸图片。
+Matrix.ScaleToFit.START：同上，头部显示。
+
+FIT_XY 
+用Matrix.ScaleToFit.FILL来拉伸图片。
+Matrix.ScaleToFit.FILL：原图完全填充容器，可能会改变宽高比。
+
+MATRIX 
+用Matrix旋转图片
+
+ImageView.ScaleType并不是万金油。如果你注意到赋值了CENTER_INSIDE, FIT_CENTER, FIT_END 和FIT_START的ImageView的实际边界往往都比缩放后的图片要大。如果要设置ImageView的宽高于缩放后的图片一致，在xml中添加
+```
+android:adjustViewBounds="true”
+```
+
+
 
