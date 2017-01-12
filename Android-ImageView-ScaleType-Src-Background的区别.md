@@ -61,5 +61,7 @@ ImageView.ScaleType并不是万金油。如果你注意到赋值了CENTER_INSIDE
 android:adjustViewBounds="true”
 ```
 
+参考：http://www.jianshu.com/p/7401aa75f6f3
+
 
 
