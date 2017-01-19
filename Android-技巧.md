@@ -52,3 +52,43 @@ public String getDiskCacheDir(Context context) {
 }  
 ```
 可以看到，当SD卡存在或者SD卡不可被移除的时候，就调用getExternalCacheDir()方法来获取缓存路径，否则就调用getCacheDir()方法来获取缓存路径。前者获取到的就是 /sdcard/Android/data/<application package>/cache 这个路径，而后者获取到的是 /data/data/<application package>/cache 这个路径。
+
+```
+ ($rootDir)
++- /data                -> Environment.getDataDirectory()
+|   |
+|   |   ($appDataDir)
+|   +- data/com.srain.cube.sample
+|       |
+|       |   ($filesDir)
+|       +- files            -> Context.getFilesDir() / Context.getFileStreamPath("")
+|       |       |
+|       |       +- file1    -> Context.getFileStreamPath("file1")
+|       |   ($cacheDir)
+|       +- cache            -> Context.getCacheDir()
+|       |
+|       +- app_$name        ->(Context.getDir(String name, int mode)
+|
+|   ($rootDir)
++- /storage/sdcard0     -> Environment.getExternalStorageDirectory()
+    |                       / Environment.getExternalStoragePublicDirectory("")
+    |
+    +- dir1             -> Environment.getExternalStoragePublicDirectory("dir1")
+    |
+    |   ($appDataDir)
+    +- Andorid/data/com.srain.cube.sample
+        |
+        |   ($filesDir)
+        +- files        -> Context.getExternalFilesDir("")
+        |   |
+        |   +- file1    -> Context.getExternalFilesDir("file1")
+        |   +- Music    -> Context.getExternalFilesDir(Environment.Music);
+        |   +- Picture  -> ... Environment.Picture
+        |   +- ...
+        |
+        |   ($cacheDir)
+        +- cache        -> Context.getExternalCacheDir()
+        |
+        +- ???
+各个路径的特性
+```
