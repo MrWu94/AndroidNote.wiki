@@ -92,3 +92,5 @@ public String getDiskCacheDir(Context context) {
         +- ???
 各个路径的特性
 ```
+
+参考：https://www.liaohuqiu.net/cn/posts/storage-in-android/
