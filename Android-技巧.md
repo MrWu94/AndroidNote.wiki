@@ -93,4 +93,62 @@ public String getDiskCacheDir(Context context) {
 各个路径的特性
 ```
 
+各个路径的特性
+
+下面介绍这些路径的特性以及使用中需要注意的细节:
+
+1、根目录($rootDir)：
+
+- 内部存储路径： /data, 通过 Environment.getDataDirectory() 获取
+- 外部存储路径： /storage/sdcard0 (也有类似 /mnt/ 这样的），通过 Environment.getExternalStorageDirectory() 获取
+
+```
+Environment.getDataDirectory(): 
+        /data
+
+Environment.getExternalStorageDirectory(): 
+        /storage/sdcard0
+```
+
+2、应用数据目录($appDataDir)
+
+- 内部储存: $appDataDir = $rootDir/data/$packageName,
+- 外部存储: $appDataDir = $rootDir/Andorid/data/$packageName
+
+在这些目录下的数据，在 app 卸载之后，会被系统删除，我们应将应用的数据放于这两个目录中。
+
+3、外部存储中，公开的数据目录。 这些目录将不会随着应用的删除而被系统删除，请斟酌使用
+
+·
+
+```
+Environment.getExternalStorageDirectory(): 
+    /storage/sdcard0
+
+// 同 $rootDir
+Environment.getExternalStoragePublicDirectory(""): 
+    /storage/sdcard0
+
+Environment.getExternalStoragePublicDirectory("folder1"): 
+    /storage/sdcard0/folder1
+```
+
+4、应用数据目录下的目录
+
+一般的在 $appDataDir 下，会有两个目录
+
+1、数据缓存：$cacheDir = $appDataDir/cache:
+- -内部存储：Context.getCacheDir(), 机身内存不足时，文件会被删除
+- 外部存储：Context.getExternalCacheDir()
+外部存储没有实时监控，当空间不足时，文件不会实时被删除，可能返回空对象
+
+```
+Context.getCacheDir(): 
+        /data/data/com.srain.cube.sample/cache
+
+Context.getExternalCacheDir(): 
+        /storage/sdcard0/Android/data/com.srain.cube.sample/cache
+```
+
+
 参考：https://www.liaohuqiu.net/cn/posts/storage-in-android/
