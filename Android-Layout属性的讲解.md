@@ -65,3 +65,21 @@ android:layout_marginRight 　 右偏移的值;
 
 ```
 
+```
+<TextView
+		android:id="@+id/txt_search"
+		android:layout_width="fill_parent"
+		android:layout_height="33dp"
+		android:drawableLeft="@drawable/search_icon"
+		android:background="@drawable/search_ba"
+		android:layout_margin="15dp"
+		android:paddingLeft="20dp"
+		android:text="@string/search"
+		android:drawablePadding="10dp"
+		android:textColor="@color/black1"
+		android:gravity="center|left"
+		android:singleLine="true" />
+```
+
+
+
