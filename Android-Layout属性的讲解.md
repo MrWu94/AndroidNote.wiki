@@ -1,5 +1,13 @@
 Android RelativeLayout 属性
 
+```
+android:padding=10dp; //内边距上下左右距离10dp
+android layout-margin=30dp;//外边距上下左右距离30dp
+
+```
+
+```
+
 
 padding 是指裡面的間距
 
@@ -54,4 +62,6 @@ android:layout_marginBottom 下偏移的值;
 android:layout_marginLeft 　　左偏移的值;
 
 android:layout_marginRight 　 右偏移的值;
+
+```
 
