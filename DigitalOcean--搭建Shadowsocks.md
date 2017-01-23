@@ -31,14 +31,14 @@
 
 配置文件说明
 
-server：服务监听的地址，服务端可填写的0.0.0.0
-server-port:服务器端口
-local-port：本地端的端口
-local-address：本地端监听的地址
-password：用于加密的密码
-timeout：超时时间
-method：加密方式，建议rc4-md5，因为这个速度快
-fast-open：
+- server：服务监听的地址，服务端可填写的0.0.0.0
+- server-port:服务器端口
+- local-port：本地端的端口
+- local-address：本地端监听的地址
+- password：用于加密的密码
+- timeout：超时时间
+- method：加密方式，建议rc4-md5，因为这个速度快
+- fast-open：
 
 ##配置：Supervisor
 
