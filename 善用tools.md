@@ -31,8 +31,9 @@ Manifest文件中并且与activities联系在一起，而非layout）。可以�
     tools:layout="@layout/fragment_content"/>
 ```
 
-    	tools:listitem／listheader／listfooter
-        顾名思义，这三个属性可用于诸如ListView、GridView、ExpandableListView等AdapterView的子类中，实现内容布局的预览。注意：经实践，在Android Studio中已经无法达到这些元素的内容预览效果，但tools:listitem属性可以用在RecyclerView中，比如：
+tools:listitem／listheader／listfooter
+顾名思义，这三个属性可用于诸如ListView、GridView、ExpandableListView等AdapterView的子类中，实现内容布局的预览。注意：经实践，在Android Studio中已经无法达到这些元素的内容预览效果，但tools:listitem属性可以用在RecyclerView中，比如：
+
 ```
  <android.support.v7.widget.RecyclerView
         android:layout_width="match_parent"
