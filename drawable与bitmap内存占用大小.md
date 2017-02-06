@@ -6,6 +6,8 @@
  
 好吧，先来看第1个测试！
 以下这个是测试加载1000个Drawable对象的代码，很简单的，我就不解释了！
+
+```java
  
 public class Main extends Activity
 {
@@ -27,7 +29,7 @@ public class Main extends Activity
         }
     }
 }
- 
+```
  
 输出结果：
 04-07 21:49:25.248: D/szipinf(7828): Initializing inflate state
@@ -44,6 +46,7 @@ public class Main extends Activity
 程序没有报错，正常运行，加载1000个Drawable对象没问题。
  
 下面再来看一下加载1000个Bitmap对象的代码，同样的，代码很简单的，我就不解释了！
+```java
 public class Main extends Activity
 {
     int number = 1000;
@@ -64,7 +67,7 @@ public class Main extends Activity
        }
     }
 }
- 
+```
 输出结果：
 04-07 22:06:05.344: D/szipinf(7937): Initializing inflate state
 04-07 22:06:05.374: E/(7937): 测试第1张图片
@@ -124,6 +127,7 @@ public class Main extends Activity
 下面我们再来看一个例子，这个也是加载Bitmap对象。
 只不过，之次不是使用BitmapFactory的decodeResource方法，
 而是使用decodeStream方法，看代码。
+```java
 public class Main extends Activity
 {
     int number = 1000;
@@ -145,6 +149,7 @@ public class Main extends Activity
     }
 }
  
+```
  
 输出结果：
 04-07 22:16:12.676: E/(8091): 测试第561张图片
