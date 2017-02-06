@@ -1,12 +1,12 @@
 Android RelativeLayout 属性
 
-```
+```xml
 android:padding=10dp; //内边距上下左右距离10dp
 android layout-margin=30dp;//外边距上下左右距离30dp
 
 ```
 
-```
+```xml
 
 
 padding 是指裡面的間距
@@ -65,7 +65,7 @@ android:layout_marginRight 　 右偏移的值;
 
 ```
 
-```
+```xml
 <TextView
 		android:id="@+id/txt_search"
 		android:layout_width="fill_parent"
