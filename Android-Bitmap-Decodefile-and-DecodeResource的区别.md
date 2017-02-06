@@ -8,7 +8,7 @@ decodeResource()用于读取Res、Raw等资源，得到的是图片的原始尺�
 
 可以看的出来，decodeResource()比decodeFile()多了一个缩放系数，缩放系数的计算依赖于屏幕密度，当然这个参数也是可以调整的：
 
-```
+```java
 // 通过BitmapFactory.Options的这几个参数可以调整缩放系数
 public class BitmapFactory {
      public static class Options {
@@ -41,7 +41,7 @@ inScaled属性
 手动设置缩放系数
 如果你不想依赖于这个系统本身的density，你可以手动设置inDensity和inTargetDensity来控制缩放系数：
 
-```
+```java
 BitmapFactory.Options options = new BitmapFactory.Options();
 options.inJustDecodeBounds = false;
 options.inSampleSize = 1;
