@@ -1,6 +1,6 @@
 首先ImageView有两个显示图片的属性，分别是src和background。从名字上看可以知道第一个是资源（画），第二个是背景（画框）。
 
-```
+```java
 //background
 mImageView.setBackground();
 mImageView.setBackgroundResource();
