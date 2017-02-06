@@ -1,6 +1,6 @@
 ##Space控件
 Space控件是在Android 4.0中加入，是个空白的view，用于进行分隔。我们在组件中加入一下XML代码，布局上下隔出20dip的空隙。
-```
+```xml
 <Space android:layout_width="wrap_content" 
         android:layout_height="20dip" />
 ```
@@ -15,7 +15,7 @@ Space控件是在Android 4.0中加入，是个空白的view，用于进行分隔
 
 ##Html.fromHtml()
 Android TextView使用HTML处理字体样式、显示图片等
-```
+```java
 String html="<html><head><title>TextView使用HTML</title></head><body><p><strong>强调</strong></p><p><em>斜体</em></p>"  
                 +"<p><a href=\"http://www.dreamdu.com/xhtml/\">超链接HTML入门</a>学习HTML!</p><p><font color=\"#aabb00\">颜色1"  
                 +"</p><p><font color=\"#00bbaa\">颜色2</p><h1>标题1</h1><h3>标题2</h3><h6>标题3</h6><p>大于>小于<</p><p>" +  
@@ -39,7 +39,7 @@ getFilesDir()方法用于获取/data/data/<application package>/files目录
 
 如果使用上面的方法，当你的应用在被用户卸载后，SDCard/Android/data/你的应用的包名/ 这个目录下的所有文件都会被删除，不会留下垃圾信息。
 而且上面二个目录分别对应 设置->应用->应用详情里面的”清除数据“与”清除缓存“选项
-```
+```java
 public String getDiskCacheDir(Context context) {  
     String cachePath = null;  
     if (Environment.MEDIA_MOUNTED.equals(Environment.getExternalStorageState())  
@@ -53,7 +53,7 @@ public String getDiskCacheDir(Context context) {
 ```
 可以看到，当SD卡存在或者SD卡不可被移除的时候，就调用getExternalCacheDir()方法来获取缓存路径，否则就调用getCacheDir()方法来获取缓存路径。前者获取到的就是 /sdcard/Android/data/<application package>/cache 这个路径，而后者获取到的是 /data/data/<application package>/cache 这个路径。
 
-```
+```java
  ($rootDir)
 +- /data                -> Environment.getDataDirectory()
 |   |
@@ -102,7 +102,7 @@ public String getDiskCacheDir(Context context) {
 - 内部存储路径： /data, 通过 Environment.getDataDirectory() 获取
 - 外部存储路径： /storage/sdcard0 (也有类似 /mnt/ 这样的），通过 Environment.getExternalStorageDirectory() 获取
 
-```
+```java
 Environment.getDataDirectory(): 
         /data
 
@@ -121,7 +121,7 @@ Environment.getExternalStorageDirectory():
 
 ·
 
-```
+```java
 Environment.getExternalStorageDirectory(): 
     /storage/sdcard0
 
@@ -142,7 +142,7 @@ Environment.getExternalStoragePublicDirectory("folder1"):
 - 外部存储：Context.getExternalCacheDir()
 外部存储没有实时监控，当空间不足时，文件不会实时被删除，可能返回空对象
 
-```
+```java
 Context.getCacheDir(): 
         /data/data/com.srain.cube.sample/cache
 
