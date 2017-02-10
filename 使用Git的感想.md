@@ -25,4 +25,17 @@ git rebase --onto git rebase -i 等到基础差不多了，玩玩这两条命令
 Git merge 合并让你觉得成就感爆棚，但是看看别人是如何优雅的使用 rebase 衍合分支的，心里总归有点儿羡慕吧。
 
 
+git merge dev
+```
+$ git merge dev
+Updating d17efd8..fec145a
+Fast-forward
+ readme.txt |    1 +
+ 1 file changed, 1 insertion(+)
+```
+注意到上面的Fast-forward信息，Git告诉我们，这次合并是“快进模式”，也就是直接把master指向dev的当前提交，所以合并速度非常快。
+
+
+
+
 学习博客总结的几点：http://ryanhoo.github.io/blog/2014/10/16/why-and-how-to-use-github/
