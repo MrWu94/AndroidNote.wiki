@@ -24,6 +24,11 @@ git rebase --onto git rebase -i 等到基础差不多了，玩玩这两条命令
 
 Git merge 合并让你觉得成就感爆棚，但是看看别人是如何优雅的使用 rebase 衍合分支的，心里总归有点儿羡慕吧。
 
+首先，我们创建dev分支，然后切换到dev分支：
+```
+$ git checkout -b dev
+Switched to a new branch 'dev'
+```
 
 git merge dev
 ```
@@ -34,6 +39,12 @@ Fast-forward
  1 file changed, 1 insertion(+)
 ```
 注意到上面的Fast-forward信息，Git告诉我们，这次合并是“快进模式”，也就是直接把master指向dev的当前提交，所以合并速度非常快。
+
+合并完成后，就可以放心地删除dev分支了：
+```
+$ git branch -d dev
+Deleted branch dev (was fec145a).
+```
 
 
 
