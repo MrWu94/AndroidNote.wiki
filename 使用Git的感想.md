@@ -49,6 +49,8 @@ Deleted branch dev (was fec145a).
 
 请注意，合并结果中最后一次提交所指向的快照，无论是通过衍合，还是三方合并，都会得到相同的快照内容，只不过提交历史不同罢了。衍合是按照每行的修改次序重演一遍修改，而合并是把最终结果合在一起。
 
+git分支管理策略：http://www.ruanyifeng.com/blog/2012/07/git.html
+
 博客：http://blog.chinaunix.net/uid-27714502-id-3436696.html
 http://blog.chinaunix.net/uid-27714502-id-3436694.html
 学习博客总结的几点：http://ryanhoo.github.io/blog/2014/10/16/why-and-how-to-use-github/
