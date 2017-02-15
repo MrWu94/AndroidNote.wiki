@@ -36,3 +36,54 @@ android:width 描边的宽度
 android:dashWidth 设置虚线时的横线长度
 android:dashGap 设置虚线时的横线之间的距离
 ```
+
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="line">
+    <!-- 实际显示的线 -->
+    <stroke
+        android:width="1dp"
+        android:color="#2F90BD"
+        android:dashGap="2dp"
+        android:dashWidth="4dp" />
+    <!-- 形状的高度 -->
+    <size android:height="4dp" />
+</shape>
+```
+画线时，有几点特性必须要知道的：
+
+只能画水平线，画不了竖线；
+##线的高度是通过stroke的android:width属性设置的；
+##size的android:height属性定义的是整个形状区域的高度；
+##size的height必须大于stroke的width，否则，线无法显示；
+线在整个形状区域中是居中显示的；
+线左右两边会留有空白间距，线越粗，空白越大；
+引用虚线的view需要添加属性android:layerType，值设为"software"，否则显示不了虚线。
+
+
+首先，shape根元素有些属性只适用于ring类型，先过目下这些属性吧：
+
+android:innerRadius 内环的半径
+android:innerRadiusRatio 浮点型，以环的宽度比率来表示内环的半径，默认为3，表示内环半径为环的宽度除以3，该值会被android:innerRadius覆盖
+android:thickness 环的厚度
+android:thicknessRatio 浮点型，以环的宽度比率来表示环的厚度，默认为9，表示环的厚度为环的宽度除以9，该值会被android:thickness覆盖
+android:useLevel 一般为false，否则可能环形无法显示，只有作为LevelListDrawable使用时才设为true
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:innerRadiusRatio="3"
+    android:shape="ring"
+    android:thicknessRatio="9"
+    android:useLevel="false">
+    <gradient
+        android:endColor="#2F90BD"
+        android:startColor="#FFFFFF"
+        android:type="sweep" />
+    <stroke
+        android:width="1dp"
+        android:color="@android:color/black" />
+</shape>
+```
