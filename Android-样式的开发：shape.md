@@ -87,3 +87,32 @@ android:useLevel 一般为false，否则可能环形无法显示，只有作为L
         android:color="@android:color/black" />
 </shape>
 ```
+
+如果想让这个环形旋转起来，变成可用的进度条，则只要在shape外层包多一个rotate元素就可以了。
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<rotate xmlns:android="http://schemas.android.com/apk/res/android"
+    android:fromDegrees="0"
+    android:toDegrees="360"
+    android:pivotX="50%"
+    android:pivotY="50%"
+
+     >
+   
+    <shape
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        android:innerRadiusRatio="3"
+        android:shape="ring"
+        android:thicknessRatio="14"
+        android:useLevel="false"
+
+        >
+        <gradient
+            android:endColor="#BFBFBF"
+            android:type="sweep"
+            android:startColor="#FFFFFF" >
+        </gradient>
+    </shape>
+
+</rotate>
+```
