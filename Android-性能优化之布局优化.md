@@ -129,3 +129,5 @@ public void showEmptyView() {
     }
 ```
 现在你可能会问，ViewStub和View.GONE的区别。他们的共同点是一开始的时候都不会显示，但是View.GONE在布局加载的时候，就已经添加到布局树上了，而ViewStub只会在显示的时候才会渲染布局。最后注意ViewStub加载的布局中不能有merge。
+
+参考：http://www.jianshu.com/p/c0e0cca14162
