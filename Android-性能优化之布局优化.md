@@ -52,10 +52,10 @@
 布局顶结点是FrameLayout且不需要设置background或padding等属性，可以用merge代替，因为Activity内容试图的parent view就是个FrameLayout，所以可以用merge消除只剩一个。<br>
 某布局作为子布局被其他布局include时，使用merge当作该布局的顶节点，这样在被引入时顶结点会自动被忽略，而将其子节点全部合并到主布局中。
 为了更好理解这两种情况，我们复习一下DecroView，DecroView是Activity的顶级View，继承与FramLayout,内部有一个竖直方向的LinerLayout,上面是标题栏，下面内容栏，内容栏是我们Activity的setContentView的布局，这个内容栏是个FramLayout。
-!()[http://upload-images.jianshu.io/upload_images/1836169-26abc676ef4b9ad9.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240]
+![](http://upload-images.jianshu.io/upload_images/1836169-26abc676ef4b9ad9.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 我们看第一种情况，我们通过View Hierarchy工具看一下，如图：
-!()[http://upload-images.jianshu.io/upload_images/1836169-2a70199a8e7e150f.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240]
+![](http://upload-images.jianshu.io/upload_images/1836169-2a70199a8e7e150f.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 发现了有一个FrameLayout是不需要的。使用< merge/>修改。
 ```xml
@@ -72,7 +72,7 @@
 ```
 
 我们在通过View Hierarchy工具看一下，如图：
-!()[http://upload-images.jianshu.io/upload_images/1836169-732f7e6aa1e1c6db.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240]
+![](http://upload-images.jianshu.io/upload_images/1836169-732f7e6aa1e1c6db.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 我们在看第二种情况
 
