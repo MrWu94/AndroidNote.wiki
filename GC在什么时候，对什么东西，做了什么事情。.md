@@ -51,3 +51,4 @@ PS：加起来不到100%，是因为有确实少数直接说不知道，或者�
     分析：同上面2个问题的第四点。
 
 参考：http://icyfenix.iteye.com/blog/715301 
+补充：https://github.com/pzxwhc/MineKnowContainer/issues/26
