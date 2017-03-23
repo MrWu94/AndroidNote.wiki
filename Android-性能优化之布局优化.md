@@ -130,4 +130,13 @@ public void showEmptyView() {
 ```
 现在你可能会问，ViewStub和View.GONE的区别。他们的共同点是一开始的时候都不会显示，但是View.GONE在布局加载的时候，就已经添加到布局树上了，而ViewStub只会在显示的时候才会渲染布局。最后注意ViewStub加载的布局中不能有merge。
 
+###如何优化?
+
+减少布局的层级,合理的使用include,merge,ViewStub</br>
+自定义组件的onDraw()中避免大量创建临时对象,比如String,以免频繁触发GC</br>
+自定义组件的onDraw()中,考虑使用canvas.clipRect()绘制需要被绘制的区域</br>
+对像ListView这样的组件容器,考虑使用convertView,使用ViewHolder,</br>
+考虑使用性能更高的组件,比如推荐使用RecycleView来代替ListView,
+###使用staticlayout来实现自动换行</br>
+
 参考：http://www.jianshu.com/p/c0e0cca14162
