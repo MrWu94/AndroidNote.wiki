@@ -4,4 +4,7 @@
  TCP keep alive的表现：<br>
  当一个连接“一段时间”没有数据通讯时，一方会发出一个心跳包（Keep Alive包），如果对方有回包则表明当前连接有效，继续监控。<br>
 
-参考：http://www.cnblogs.com/cswuyg/p/3653263.html
+参考：
+http://www.cnblogs.com/cswuyg/p/3653263.html <br>
+http://web.jobbole.com/84316/ <br>
+http://web.jobbole.com/84318/
