@@ -31,7 +31,7 @@ public class Main extends Activity
 }
 ```
  
-象没问题。
+
  
 下面再来看一下加载1000个Bitmap对象的代码，同样的，代码很简单的，我就不解释了！
 ```java
