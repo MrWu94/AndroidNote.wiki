@@ -40,5 +40,7 @@ TCP保活计时器（keepalive timer）
 
 我以前以为三次握手是在accept函数中，但是最近在处理我程序高并发的时候发现了，其实三次握手是在listen函数中完成的。（再次证明懂底层才是优化的王道）
 
-参考：http://www.jianshu.com/p/3f42172f582b
+参考：<br>
+http://www.jianshu.com/p/3f42172f582b<br>
+http://youbingchenyoubing.leanote.com/post/%E4%BB%8E%E5%8E%9F%E7%90%86%E4%B8%8A%E8%AF%A6%E8%A7%A3socket-TCP%E8%BF%9E%E6%8E%A5
 
