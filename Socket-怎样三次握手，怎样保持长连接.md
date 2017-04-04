@@ -46,6 +46,12 @@ TCP保活计时器（keepalive timer）
 心跳包一般来说都是在逻辑层发送空的echo包来实现的。下一个定时器，在一定时间间隔下发送一个空包给客户端，然后客户端反馈一个同样的空包回来，服务器如果在一定时间内收不到客户端发送过来的反馈包，那就只有认定说掉线了。<br>
 其实，要判定掉线，只需要send或者recv一下，如果结果为零，则为掉线。
 
+![Paste_Image.png](http://upload-images.jianshu.io/upload_images/1990324-59829fb0a995993c.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+
+
+
+![Paste_Image.png](http://upload-images.jianshu.io/upload_images/1990324-14caece6b9383442.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+
 参考：<br>
 http://www.jianshu.com/p/3f42172f582b<br>
 http://youbingchenyoubing.leanote.com/post/%E4%BB%8E%E5%8E%9F%E7%90%86%E4%B8%8A%E8%AF%A6%E8%A7%A3socket-TCP%E8%BF%9E%E6%8E%A5
