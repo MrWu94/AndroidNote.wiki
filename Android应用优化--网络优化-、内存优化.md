@@ -49,4 +49,8 @@ Android Studio中的Android Monitor,选择其中的Memory<br>
 
 如果你能明确知道HashMap的大小,那就再初始化时为其制定容量<br>
 
-Android SDK中包含一个“zipalign”的工具，它能够对打包的应用程序进行优化。在你的应用程序上运行zipalign，使得在运行时Android与应用程序间的交互更加有效率。因此，这种方式能够让应用程序和整个系统运行得更快。
+Android SDK中包含一个“zipalign”的工具，它能够对打包的应用程序进行优化。在你的应用程序上运行zipalign，使得在运行时Android与应用程序间的交互更加有效率。因此，这种方式能够让应用程序和整个系统运行得更快。<br>
+
+ 为了能够手动对齐程序包，Android 1.6及以后的SDK的tools/文件夹下都有zipalign工具。你可以使用它来对齐任何版本下的程序包。你必须在签名apk文件后进行，使用以下命令：zipalign -v 4 source.apk destination.apk<br>
+验证对齐：<br>
+以下的命令用于检查程序包是否进行了对齐：zipalign -c -v 4 application.apk
