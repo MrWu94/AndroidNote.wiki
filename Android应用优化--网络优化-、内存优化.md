@@ -1,15 +1,15 @@
-##网络优化
+### 网络优化
 
 为什么?
 
 现在App几乎都需要联网操作,做好网络优化一方面可以提高体验,另一方面可以减少流量和电量的损耗.另外,无论是对用户还是网络服务提供者,网络同样是一种资源,任何开发者都不应该假设网络资源是无限制的.
 
-如何检测?
+### 如何检测?
 
-使用Android Studio里的Network Traffic Tools来查看网络请求<br>
-使用Android Studio中的Monitor<br>
-使用Fidder或者Charles等抓包工具分析网络数据包<br>
-如何优化?<br>
+1、使用Android Studio里的Network Traffic Tools来查看网络请求<br>
+2、使用Android Studio中的Monitor<br>
+3、使用Fidder或者Charles等抓包工具分析网络数据包<br>
+4、如何优化?<br>
 
 有必要的时候务必做好缓存,无论是图片还是普通的数据,使用LruCache和DiskLruCache构建自己的缓存系统,并根据实际场景设计缓存策略<br>
 避免过度的网络同步,合并相关的网络请求<br>
@@ -18,18 +18,18 @@
 ###某些情况下可以采用IP直连,一方面可以减少DNS解析时间,另一方面可以防止域名劫持
 
 
-##内存优化
+### 内存优化
 为什么?
 
 资源总是有限的,内存同样也是一种资源.在Android当中,过度的/不恰当占用内存资源,会导致应用频繁被杀死,最终也会影响用户的整体体验.任何一名开发者,都应该将节省内存牢记心中.
 
 如何检测?
 
-使用LeakCanary<br>
-使用MAT分析Java堆<br>
-使用Android Device Monitor中的Application Tracker追踪内存分配信息<br>
-Android Studio中的Android Monitor,选择其中的Memory<br>
-如何优化?<br>
+1、使用LeakCanary<br>
+2、使用MAT分析Java堆<br>
+3、使用Android Device Monitor中的Application Tracker追踪内存分配信息<br>
+4、Android Studio中的Android Monitor,选择其中的Memory<br>
+5、如何优化?<br>
 
 主动的释放内存,在onLowMemory()和onTrimMemory()中适当的释放内存<br>
 
