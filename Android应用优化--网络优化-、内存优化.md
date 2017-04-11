@@ -48,3 +48,5 @@ Android Studio中的Android Monitor,选择其中的Memory<br>
 使用异步队列时考虑有界队列<br>
 
 如果你能明确知道HashMap的大小,那就再初始化时为其制定容量<br>
+
+Android SDK中包含一个“zipalign”的工具，它能够对打包的应用程序进行优化。在你的应用程序上运行zipalign，使得在运行时Android与应用程序间的交互更加有效率。因此，这种方式能够让应用程序和整个系统运行得更快。
