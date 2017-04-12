@@ -59,7 +59,7 @@ Android SDK中包含一个“zipalign”的工具，它能够对打包的应用�
 
 1 主动释放ImageView的图片资源<br>
 由于我们在实际开发中，很多情况是在xml布局文件中设置ImageView的src或者在代码中调用ImageView.setImageResource/setImageURI/setImageDrawable等方法设置图像，下面代码可以回收这个ImageView所对应的资源：<br>
-```
+```java
 private static void recycleImageViewBitMap(ImageView imageView) {
     if (imageView != null) {
         BitmapDrawable bd = (BitmapDrawable) imageView.getDrawable();
@@ -83,7 +83,7 @@ private static void rceycleBitmap(Bitmap bitmap) {
 
 2主动释放ImageView的背景资源<br>
 如果你的ImageView是有Background，那么下面的代码可以释放他：<br>
-```
+```java
 public static void recycleBackgroundBitMap(ImageView view) {
     if (view != null) {
         BitmapDrawable bd = (BitmapDrawable) view.getBackground();
