@@ -1,0 +1,1 @@
+https://github.com/Trinea/android-common/blob/master/src/cn/trinea/android/common/util/NetWorkUtils.java
