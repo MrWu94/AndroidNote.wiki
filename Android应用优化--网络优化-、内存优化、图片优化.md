@@ -17,7 +17,7 @@
 减少数据传输量,对传输的数据做压缩.如果传输的是图片,需要选择合适的图片格式以及根据显示大小请求合适规格的图片.对于普通数据,可以考虑使用ProtocalBuffers来减小传输数据的大小.<br>
 ###某些情况下可以采用IP直连,一方面可以减少DNS解析时间,另一方面可以防止域名劫持
 
-
+youhua
 ### 内存优化
 为什么?
 
@@ -54,3 +54,53 @@ Android SDK中包含一个“zipalign”的工具，它能够对打包的应用�
  为了能够手动对齐程序包，Android 1.6及以后的SDK的tools/文件夹下都有zipalign工具。你可以使用它来对齐任何版本下的程序包。你必须在签名apk文件后进行，使用以下命令：zipalign -v 4 source.apk destination.apk<br>
 验证对齐：<br>
 以下的命令用于检查程序包是否进行了对齐：zipalign -c -v 4 application.apk
+
+### 图片优化
+
+1 主动释放ImageView的图片资源<br>
+由于我们在实际开发中，很多情况是在xml布局文件中设置ImageView的src或者在代码中调用ImageView.setImageResource/setImageURI/setImageDrawable等方法设置图像，下面代码可以回收这个ImageView所对应的资源：<br>
+```
+private static void recycleImageViewBitMap(ImageView imageView) {
+    if (imageView != null) {
+        BitmapDrawable bd = (BitmapDrawable) imageView.getDrawable();
+        rceycleBitmapDrawable(bd);
+    }
+}
+private static void rceycleBitmapDrawable(BitmapDrawable bitmapDrawable) {
+    if (bitmapDrawable != null) {
+        Bitmap bitmap = bitmapDrawable.getBitmap();
+        rceycleBitmap(bitmap);
+    }
+    bitmapDrawable = null;
+}
+private static void rceycleBitmap(Bitmap bitmap) {
+    if (bitmap != null && !bitmap.isRecycled()) {
+        bitmap.recycle();
+        bitmap = null;
+    }
+}
+```
+
+2主动释放ImageView的背景资源<br>
+如果你的ImageView是有Background，那么下面的代码可以释放他：<br>
+```
+public static void recycleBackgroundBitMap(ImageView view) {
+    if (view != null) {
+        BitmapDrawable bd = (BitmapDrawable) view.getBackground();
+        rceycleBitmapDrawable(bd);
+    }
+}
+public static void recycleImageViewBitMap(ImageView imageView) {
+    if (imageView != null) {
+        BitmapDrawable bd = (BitmapDrawable) imageView.getDrawable();
+        rceycleBitmapDrawable(bd);
+    }
+}
+private static void rceycleBitmapDrawable(BitmapDrawable bitmapDrawable) {
+    if (bitmapDrawable != null) {
+        Bitmap bitmap = bitmapDrawable.getBitmap();
+        rceycleBitmap(bitmap);
+    }
+    bitmapDrawable = null;
+}
+```
