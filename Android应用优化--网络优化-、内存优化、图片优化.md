@@ -104,3 +104,18 @@ private static void rceycleBitmapDrawable(BitmapDrawable bitmapDrawable) {
     bitmapDrawable = null;
 }
 ```
+
+### 使用zipalign优化你的apk
+在编写完所有代码，并通过编译系统生成APK之后，你需要使用zipalign对APK进行重新校准。如果你不做这个步骤，会导致你的APK需要更多的RAM，因为一些类似图片资源的东西不能被mapped。
+
+Notes::Google Play不接受没有经过zipalign的APK。
+
+### 使用组件和多进程的方式
+如果合适的话，有一个更高级的技术可以帮助你的app管理内存使用：通过把你的app组件切分成多个组件，运行在不同的进程中。这个技术必须谨慎使用，大多数app都不应该运行在多个进程中。因为如果使用不当，它会显著增加内存的使用，而不是减少。当你的app需要在后台运行与前台一样的大量的任务的时候，可以考虑使用这个技术。
+
+一个典型的例子是创建一个可以长时间后台播放的Music Player。如果整个app运行在一个进程中，当后台播放的时候，前台的那些UI资源也没有办法得到释放。类似这样的app可以切分成2个进程：一个用来操作UI，另外一个用来后台的Service.
+
+你可以通过在manifest文件中声明'android:process'属性来实现某个组件运行在另外一个进程的操作。
+```
+<service android:name=".PlaybackService"         android:process=":background" />
+```
