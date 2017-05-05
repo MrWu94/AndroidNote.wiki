@@ -1,19 +1,19 @@
-##Space控件
+## Space控件
 Space控件是在Android 4.0中加入，是个空白的view，用于进行分隔。我们在组件中加入一下XML代码，布局上下隔出20dip的空隙。
 ```xml
 <Space android:layout_width="wrap_content" 
         android:layout_height="20dip" />
 ```
 
-##TextView.setError() 
+## TextView.setError() 
 在验证用户输入的时候很棒
 在App开发的过程中，有时需要对输入信息做信息进行过滤并提示用户。例如在使用EditText时，用户输入信息有误，友好的交互是提示用户
 
-##TextUtils.isEmpty
+## TextUtils.isEmpty
 (CharSequence str)这个方法是系统为我们提供的一个非常方便的判断一个CharSequence类型的
 参数是否为空的方法，这个方法的返回值是一个boolean，当括号内参数为（null）或者（""）时，返回true。
 
-##Html.fromHtml()
+## Html.fromHtml()
 Android TextView使用HTML处理字体样式、显示图片等
 ```java
 String html="<html><head><title>TextView使用HTML</title></head><body><p><strong>强调</strong></p><p><em>斜体</em></p>"  
@@ -25,9 +25,9 @@ String html="<html><head><title>TextView使用HTML</title></head><body><p><stron
         tv.setText(Html.fromHtml(html));     
 ```
 
-##PhoneNumberUtils.convertKeypadLettersToDigits顾名思义.将字母转换为数字,类似于T9输入法,
+## PhoneNumberUtils.convertKeypadLettersToDigits顾名思义.将字母转换为数字,类似于T9输入法,
 
-##Context.getCacheDir() 
+## Context.getCacheDir() 
 获取缓存数据文件夹的路径,很简单但是知道的人不多,这个路径通常在SD卡上(这里的SD卡指的是广义上的SD卡,包括外部存储和内部存储)Adnroid/data/您的应用程序包名/cache/ 下面.测试的时候,可以去这里面看是否缓存成功.缓存在这里的好处是:不用自己再去手动创建文件夹,不用担心用户把自己创建的文件夹删掉,在应用程序卸载的时候,这里会被清空,使用第三方的清理工具的时候,这里也会被清空.
 
 程序都会专门写一个方法来获取缓存地址，如下所示
