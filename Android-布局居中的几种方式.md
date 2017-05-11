@@ -12,7 +12,7 @@ android:layout_gravity，用来指定当前组件（布局或View）在父组件
 - center_horizontal
 - center
 
-##gravity
+## gravity
 
 android:gravity是View的属性，用来指定View的子组件在View中的位置。适用于所有的View和布局。它的取值有很多
 
@@ -32,3 +32,5 @@ android:layout_centerInParent是RelativeLayout的布局属性，如果一个组�
 
 - android:layout_centerHorizontal
 - android:layout_centerVertical
+
+参考:http://blog.csdn.net/foruok/article/details/52585199
