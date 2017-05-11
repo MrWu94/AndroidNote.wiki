@@ -72,7 +72,7 @@ reboot
 到这一步done：     
 
 远程登陆VPS
-````
+```
 ssh root@ip     
 ```  
      
