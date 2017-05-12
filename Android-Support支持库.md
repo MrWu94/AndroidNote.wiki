@@ -63,21 +63,21 @@ com.android.support:multidex:1.0.0
 ##　v7 appcompat 库
 此库添加了对操作栏用户界面设计模式的支持。此库包含对 Material Design 用户界面实现的支持。
 
-**注：此库依赖于 v4 支持库．**
+## 注：此库依赖于 v4 支持库．
 
 下面是 v7 appcompat 库中包含的一些关键类：
 
-－　ActionBar - 提供操作栏用户界面模式的实现。如需了解有关使用操作栏的详细信息，请参阅操作栏开发者指南。
-－　AppCompatActivity - 添加一个应用 Activity 类，此类可作为使用支持库操作栏实现的 Activity 的基础类。
-－　AppCompatDialog - 添加一个对话框类，此类可作为 AppCompat 主题对话框的基础类。
-－　ShareActionProvider - 包含对可以添加到操作栏中的标准化分享操作（例如电子邮件或发帖至社交应用）的支持。
+－　ActionBar - 提供操作栏用户界面模式的实现。如需了解有关使用操作栏的详细信息，请参阅操作栏开发者指南。<br>
+－　AppCompatActivity - 添加一个应用 Activity 类，此类可作为使用支持库操作栏实现的 Activity 的基础类。<br>
+－　AppCompatDialog - 添加一个对话框类，此类可作为 AppCompat 主题对话框的基础类。<br>
+－　ShareActionProvider - 包含对可以添加到操作栏中的标准化分享操作（例如电子邮件或发帖至社交应用）的支持。<br>
 此库的 Gradle 构建脚本依赖关系标识符如下所示：
 
 ```java
 com.android.support:appcompat-v7:25.0.0
 ```
 
-##　v7 palette 库
+##　v7 palette 库<br>
 v7 palette 支持库包含 Palette 类，此类让您可以从图像中抽取突出颜色。例如，音乐应用可以使用 Palette 对象从专辑封面抽取主要颜色，然后使用这些颜色创建一个色彩协调的歌曲标题卡。
 
 此库的 Gradle 构建脚本依赖关系标识符如下所示：
@@ -85,7 +85,7 @@ v7 palette 支持库包含 Palette 类，此类让您可以从图像中抽取突
 com.android.support:palette-v7:25.0.0
 ```
 
-## v7 Preference 支持库
+## v7 Preference 支持库<br>
 首选项软件包提供的 API 支持添加 preference 对象（例如 CheckBoxPreference 和 ListPreference），方便用户修改 UI 设置。
 
 v7 Preference 库添加了对接口（例如 Preference.OnPreferenceChangeListener 和 Preference.OnPreferenceClickListener）以及类（例如 CheckBoxPreference 和 ListPreference）的支持。
