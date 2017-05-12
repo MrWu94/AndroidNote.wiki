@@ -1,4 +1,4 @@
-＃# v4 支持库
+## v4 支持库
 
 这些库旨在与 Android 2.3（API 级别 9）及更高版本搭配使用。与其他支持库相比，它们包含的 API 集合最大，包括对应用组件、用户界面功能、辅助功能、数据处理、网络连接以及编程实用工具的支持。
 
@@ -23,7 +23,7 @@ com.android.support:support-compat:25.0.0
 com.android.support:support-core-utils:25.0.0
 ```
 
-##v4 core-ui 库
+## v4 core-ui 库
 实现各种 UI 相关组件，例如 ViewPager、NestedScrollView 和 ExploreByTouchHelper。
 
 此库的 Gradle 构建脚本依赖关系标识符如下所示：
@@ -106,6 +106,43 @@ com.android.support:mediarouter-v7:25.0.0
 ```
 支持库 r18 中引入的 v7 mediarouter 库 API 在后续版本的支持库中可能会发生更改。目前，我们建议仅使用与 Google Cast 有关的库。
 
+## 注解支持库
+注解软件包提供的 API 支持向应用中添加注解元数据。
+
+此库的 Gradle 构建脚本依赖关系标识符如下所示：
+```java
+com.android.support:support-annotations:25.0.0
+```
+
+## 设计支持库
+设计软件包提供的 API 支持向应用中添加 Material Design 组件和模式。
+
+设计支持库添加了对应用开发者依赖的各种 Material Design 组件和模式的支持，例如抽屉式导航栏、浮动操作按钮 (FAB)、快捷信息栏和标签页。
+
+此库的 Gradle 构建脚本依赖关系标识符如下所示：
+```
+com.android.support:design:25.0.0
+```
+
+## 自定义标签页支持库
+自定义标签页软件包提供的 API 支持向应用中添加自定义标签页并对其进行管理。
+
+自定义标签页支持库添加了对自定义标签页服务和自定义标签页回调等各种类的支持。
+
+此库的 Gradle 构建脚本依赖关系标识符如下所示：
+```java
+com.android.support:customtabs:25.0.0
+```
+
+## 百分比支持库
+百分比软件包提供的 API 支持向应用中添加基于百分比的尺寸并对其进行管理。
+
+百分比支持库添加了对 PercentLayoutHelper.PercentLayoutParams 接口和各种类的支持，例如 PercentFrameLayout 和 PercentRelativeLayout。
+
+此库的 Gradle 构建脚本依赖关系标识符如下所示：
+```
+com.android.support:percent:25.0.0
+```
 
 
 
