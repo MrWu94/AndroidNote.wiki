@@ -162,8 +162,8 @@ compile 'com.android.support:support-fragment:25.0.0'
 
 
 参考资料：<br>
-－　https://developer.android.com/topic/libraries/support-library/features.html?hl=zh-cn#v7 <br>
--  https://mp.weixin.qq.com/s?__biz=MzAxNjI3MDkzOQ==&mid=2654472617&idx=1&sn=f8a61e2232c40329d83b05e94d5a7159&scene=4#wechat_redirect
+- https://developer.android.com/topic/libraries/support-library/features.html?hl=zh-cn#v7 <br>
+- https://mp.weixin.qq.com/s?__biz=MzAxNjI3MDkzOQ==&mid=2654472617&idx=1&sn=f8a61e2232c40329d83b05e94d5a7159&scene=4#wechat_redirect
 
 
 
