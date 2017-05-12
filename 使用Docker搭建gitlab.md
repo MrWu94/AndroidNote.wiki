@@ -90,4 +90,5 @@ echo 'docker start gitlab' >> /etc/rc.local
 
 参考:<br>
 https://my.oschina.net/gudaoxuri/blog/527152 <br>
-http://blog.csdn.net/baisnsf/article/details/46764133
+http://blog.csdn.net/baisnsf/article/details/46764133<br>
+https://hub.docker.com/r/sameersbn/gitlab/
