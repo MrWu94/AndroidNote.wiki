@@ -144,10 +144,26 @@ com.android.support:customtabs:25.0.0
 com.android.support:percent:25.0.0
 ```
 
+## support-v4 触角太深
+v4 包从 2011 年开始出来，由于 ViewPager、FragmentActivity 等类，v4 被大量其他包引用，早已子孙遍全球，比如 v7 兼容包 appcompat-v7 就依赖 v4。
+
+我们可以尝试通过 exclude module 可以把 v7 中 v4 去掉，然并卵，v7 依赖 FragmentActivity 这个类，而 FragmentActivity 位于 v4 的 support-fragment 中，所以依赖变成这样：
+
+```
+compile ('com.android.support:appcompat-v7:25.0.0') {
+    exclude module: 'support-v4'
+}
+compile 'com.android.support:support-fragment:25.0.0'
+```
+
+上面介绍过现在 com.android.support:support-fragment 与 com.android.support:support-v4 已经几乎无异，所以对于依赖 v7 的 App 来说这次的 v4 拆分不能带来任何依赖包体积的精简。
+
+初步看来 data-binding 也依赖与 support-v4。
 
 
-参考资料：
-－　https://developer.android.com/topic/libraries/support-library/features.html?hl=zh-cn#v7
+参考资料：<br>
+－　https://developer.android.com/topic/libraries/support-library/features.html?hl=zh-cn#v7 <br>
+-  https://mp.weixin.qq.com/s?__biz=MzAxNjI3MDkzOQ==&mid=2654472617&idx=1&sn=f8a61e2232c40329d83b05e94d5a7159&scene=4#wechat_redirect
 
 
 
