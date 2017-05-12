@@ -60,7 +60,7 @@ com.android.support:multidex:1.0.0
 ## v7 支持库
 一些库旨在与 Android 2.3（API 级别 9）及更高版本搭配使用。这些库提供了特定的功能集，并且可以单独添加到应用中，与其他库互不影响。
 
-＃＃　v7 appcompat 库
+##　v7 appcompat 库
 此库添加了对操作栏用户界面设计模式的支持。此库包含对 Material Design 用户界面实现的支持。
 
 **注：此库依赖于 v4 支持库．**
@@ -77,7 +77,7 @@ com.android.support:multidex:1.0.0
 com.android.support:appcompat-v7:25.0.0
 ```
 
-＃＃　v7 palette 库
+##　v7 palette 库
 v7 palette 支持库包含 Palette 类，此类让您可以从图像中抽取突出颜色。例如，音乐应用可以使用 Palette 对象从专辑封面抽取主要颜色，然后使用这些颜色创建一个色彩协调的歌曲标题卡。
 
 此库的 Gradle 构建脚本依赖关系标识符如下所示：
