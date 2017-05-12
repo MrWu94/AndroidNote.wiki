@@ -3,7 +3,7 @@
 Android开发，基本都会用到第三方SDK，例如百度地图、支付宝支付等。
 通常第三方的KEY都是保存在AndroidManifest中：
 
-```
+```java
 <!-- 百度地图的KEY-->
 <meta-data
   android:name="com.baidu.lbsapi.API_KEY"
@@ -13,13 +13,13 @@ Android开发，基本都会用到第三方SDK，例如百度地图、支付宝�
 方法
 
 AndroidManifest中的KEY，我们用一个变量代替，在build.gradle中动态的替换，还以百度地图SDK的KEY为例：
-```
+```java
 <meta-data
        android:name="com.baidu.lbsapi.API_KEY"
        android:value="${baidu_key}"/>
 ```
 在build.gradle中：
-```
+```java
  debug {
           manifestPlaceholders = [baidu_key: 百度地图的KEY]
       }
@@ -35,7 +35,7 @@ AndroidManifest中的KEY，我们用一个变量代替，在build.gradle中动�
 gradle中，包含包名、VersionCode、versionName、compileSdkVersion以及第三方依赖库等大量信息，管理起来，稍有不慎就会误删或者改错，导致编译失败，能不能像管理第三方KEY一样，将所有需要修改的参数统一管理起来，只修改参数，不干扰其他因素这样在版本升级中，无需打开gradle在繁杂的代码中修改各种版本号，例如：
 
 新建一个buildconfigure.gradle
-```
+```java
 // model config file ,make app build.gradle clean
 ext {
     android = [
@@ -83,7 +83,7 @@ ext {
 ```
 
 在该项目目录build.gradle中
-```
+```java
 添加buildconfigure.gradle插件
 apply from: "buildconfig.gradle"
 android{
@@ -111,8 +111,8 @@ android{
 }
 ```
 
-在依赖中
-```
+在该项目依赖中添加如下代码
+```java
 dependencies {
 
     compile fileTree(include: ['*.jar'], dir: 'libs')
