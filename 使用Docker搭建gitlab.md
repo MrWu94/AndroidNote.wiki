@@ -63,6 +63,20 @@ sudo docker run \
 
 ```
 
+错误 
+```
+Cannot connect to the Docker daemon. Is the docker daemon running on this host?
+```
+使用命令
+
+```
+sudo service docker start
+or
+sudo service docker stop
+sudo rm -rf /var/lib/docker
+sudo service docker start
+```
+
 这一步骤会耗时几分钟，因为这一步会做一些初始化操作,我们可以通过sudo docker logs gitlab来查看安装过程。 
 我们指定了10022作为ssh的访问端口，10080作为http的访问端口，
 执行完后，稍微过1-2分钟后，打开以下地址应该就可以访问gitlab了 
