@@ -65,3 +65,4 @@
 [解决Canvas的drawText绘制文本是不会自动换行的-staticlayout](https://github.com/fuqinwu/AndroidNote/wiki/%E8%A7%A3%E5%86%B3Canvas%E7%9A%84drawText%E7%BB%98%E5%88%B6%E6%96%87%E6%9C%AC%E6%98%AF%E4%B8%8D%E4%BC%9A%E8%87%AA%E5%8A%A8%E6%8D%A2%E8%A1%8C%E7%9A%84-staticlayout)
 
 
+-
