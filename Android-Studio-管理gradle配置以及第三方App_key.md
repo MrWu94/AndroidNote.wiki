@@ -143,3 +143,21 @@ dependencies {
 
 }
 ```
+
+## 避免引入其他库
+
+你的代码本身就是一个库了，因此我强烈不建议你的代码还引入别人的库。友盟推送的代码就是一个典型的反例，一个推送库引入了okhttp、okio等其他库，臃肿不堪，完全没有让我使用的欲望。<br>
+一个第三方库引入其他第三方库有很多坏处，使用者可能会遇到版本冲突的问题（比如：友盟反馈和友盟推送同时使用），方法数还会极速增多。<br>
+你可能会说appcompat这个库基本所有第三方库都会引入的，有没有什么好的办法可以避免呢？好在我们有provided关键字。provided可以将你需要的库引入，但是并不会将其打包到aar里面以CommonAdapter为例：
+```java
+dependencies {
+    provided 'com.android.support:recyclerview-v7:23.2.1'
+    provided 'com.android.databinding:baseLibrary:1.0'
+
+    provided "org.projectlombok:lombok:1.12.6"
+}
+```
+都用了私有依赖的方式来做的。
+首先，我能确定使用这个库的人，肯定使用了recyclerView，所以我通过私有依赖的方式将recyclerView的代码剔除，那么recyclerView的最终版本由使用者来定。
+
+参考：http://www.jianshu.com/p/0aacd419cb7e#
