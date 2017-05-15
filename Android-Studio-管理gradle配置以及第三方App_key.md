@@ -160,4 +160,10 @@ dependencies {
 都用了私有依赖的方式来做的。
 首先，我能确定使用这个库的人，肯定使用了recyclerView，所以我通过私有依赖的方式将recyclerView的代码剔除，那么recyclerView的最终版本由使用者来定。
 
+
+＃＃　根据需求考虑是否提供no-op
+
+如果你开发的库可能只需要在debug时才用到，但库提供的类或方法需要写入现有的代码中，那么就可以采用no-op的方案。所谓no-op就是希望某些代码仅仅存在于debug环境中，在release版本中，可能就是保留了了一些代码接口，但是并不提供实现。
+以leakcanary为例，它的文档中就给出了no-op的依赖。
+
 参考：http://www.jianshu.com/p/0aacd419cb7e#
