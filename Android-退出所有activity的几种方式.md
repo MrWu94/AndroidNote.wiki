@@ -49,7 +49,7 @@ MyApplication.getinstance().closeAllActiivty();
 
 (我们先将进入应用的第一个Activity称为BaseActivity)。明白了基本原理之后就好办了，先将BaseActivity的启动模式设置为singleTask，并重写此Activity的onNewIntent()方法用来结束自己，之后会在此Activity上进入其他Activity进行数量不定的跳转。在需要退出时只需在当前Activity上调用startActivity(this,BaseActivity.class)会首先将除BaseActivity外的所有Activity结束掉，然后会自动调用BaseActivity的onNewIntent()结束掉自己，这样所有Activity都完美的退出了。
 
-![](http://images2015.cnblogs.com/blog/834105/201601/834105-20160113175055397-1128880352.jpg)
+![](https://github.com/AndroidPreView/AndroidNote/tree/master/blog)
 
 代码实现
 
