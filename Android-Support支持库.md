@@ -67,10 +67,10 @@ com.android.support:multidex:1.0.0
 
 下面是 v7 appcompat 库中包含的一些关键类：
 
-－　ActionBar - 提供操作栏用户界面模式的实现。如需了解有关使用操作栏的详细信息，请参阅操作栏开发者指南。<br>
-－　AppCompatActivity - 添加一个应用 Activity 类，此类可作为使用支持库操作栏实现的 Activity 的基础类。<br>
-－　AppCompatDialog - 添加一个对话框类，此类可作为 AppCompat 主题对话框的基础类。<br>
-－　ShareActionProvider - 包含对可以添加到操作栏中的标准化分享操作（例如电子邮件或发帖至社交应用）的支持。<br>
+- ActionBar - 提供操作栏用户界面模式的实现。如需了解有关使用操作栏的详细信息，请参阅操作栏开发者指南。<br>
+- AppCompatActivity - 添加一个应用 Activity 类，此类可作为使用支持库操作栏实现的 Activity 的基础类。<br>
+- AppCompatDialog - 添加一个对话框类，此类可作为 AppCompat 主题对话框的基础类。<br>
+- ShareActionProvider - 包含对可以添加到操作栏中的标准化分享操作（例如电子邮件或发帖至社交应用）的支持。<br>
 此库的 Gradle 构建脚本依赖关系标识符如下所示：
 
 ```java
