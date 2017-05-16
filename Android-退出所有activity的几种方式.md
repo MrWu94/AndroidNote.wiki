@@ -1,15 +1,12 @@
-第一
+第一种方式
 ```java
 public class MyApplication extends Application {  
     private List<Activity> activityList = new ArrayList<Activity>();  
     private static MyApplication instance;  
   
-    private MyApplication() {  
-  
-    }  
-  
+    
     // 单列模式获取唯一MyApplication的实例  
-    static MyApplication getinstance() {  
+    public static MyApplication getinstance() {  
         if (instance == null) {  
             instance = new MyApplication();  
         }  
