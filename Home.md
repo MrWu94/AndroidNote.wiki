@@ -51,6 +51,9 @@
 [Android 退出所有activity的几种方式](https://github.com/AndroidPreView/AndroidNote/wiki/Android-%E9%80%80%E5%87%BA%E6%89%80%E6%9C%89activity%E7%9A%84%E5%87%A0%E7%A7%8D%E6%96%B9%E5%BC%8F)
 
 
+[Gradle 自动版本号以及自定义apk包名](https://github.com/AndroidPreView/AndroidNote/wiki/Gradle-%E8%87%AA%E5%8A%A8%E7%89%88%E6%9C%AC%E5%8F%B7%E4%BB%A5%E5%8F%8A%E8%87%AA%E5%AE%9A%E4%B9%89apk%E5%8C%85%E5%90%8D)
+
+
 ## 计算机网络原理
 
 [Socket-怎样三次握手，怎样保持长连接](https://github.com/AndroidPreView/AndroidNote/wiki/Socket-%E6%80%8E%E6%A0%B7%E4%B8%89%E6%AC%A1%E6%8F%A1%E6%89%8B%EF%BC%8C%E6%80%8E%E6%A0%B7%E4%BF%9D%E6%8C%81%E9%95%BF%E8%BF%9E%E6%8E%A5)
