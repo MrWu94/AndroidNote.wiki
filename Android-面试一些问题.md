@@ -1,4 +1,4 @@
-##Android基础
+## Android基础
 1、View的绘制流程； **自定义View如何考虑机型适配**；
 自定义View的事件分发机制；
 View和ViewGroup分别有哪些事件分发相关的回调方法；
@@ -31,7 +31,7 @@ startActivityForResult是哪个类的方法，在什么情况下使用，如果�
 混合开发，RN，weex，H5，小程序(做Android的了解一些前端js等还是很有好处的)
 说一款你认为当前比较火的应用并设计(直播APP)
 
-##Java基础
+## Java基础
 
 1、集合类以及集合框架；HashMap与HashTable实现原理，线程安全性，hash冲突及处理算法；ConcurrentHashMap <br>
 2、进程和线程的区别；多线程与线程池 <br>
@@ -46,7 +46,7 @@ startActivityForResult是哪个类的方法，在什么情况下使用，如果�
 12 、静态属性和静态方法是否可以被继承？是否可以被重写？原因<br>
 13、修改对象A的equals方法的签名，那么使用HashMap存放这个对象实例的时候，会调用哪个equals方法<br>
 
-##数据结构与算法
+## 数据结构与算法
 
 堆和栈在内存中的区别是什么(数据结构方面以及实际实现方面)
 
