@@ -25,20 +25,17 @@ android:theme="@android:style/Theme.Material.Light"
 
 自定义Material主题：
 
+```xml
 material主题可以定义为如下形式：
 @android:style/Theme.Material 
 @android:style/Theme.Material.Light
 @android:style/Theme.Material.Light.DarkActionBar
+```
 
-
-
+![](https://github.com/AndroidPreView/AndroidNote/blob/master/blog/blogpicture/material.png)
 自定义颜色基调（color palette）
 
 material可以根据自定的品牌风格，自定义主题的基础色调，如下（参考下方图片）：
-
-
-
-
 
 ```xml
 <resources>  
@@ -54,3 +51,18 @@ material可以根据自定的品牌风格，自定义主题的基础色调，如
   </style>  
 </resources>  
 ```
+
+
+自定义状态条和导航条：
+
+material还允许你轻松的自定义状态条和导航条的颜色。
+可以使用如下属性（参考下方图片）：
+android:statusBarColor，Window.setStatusBarColor
+
+![](https://github.com/AndroidPreView/AndroidNote/blob/master/blog/blogpicture/materialdesign.png)
+## 兼容性：
+
+由于Material Theme只可以在Android L Developer Preview中使用。
+所以在低版本使用的话就需要为其另设一套主题：
+在老版本使用一套主题 res/values/styles.xml，在新版本使用Material主题res/values-v21/styles.xml.
+
