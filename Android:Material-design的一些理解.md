@@ -66,3 +66,5 @@ android:statusBarColor，Window.setStatusBarColor
 所以在低版本使用的话就需要为其另设一套主题：
 在老版本使用一套主题 res/values/styles.xml，在新版本使用Material主题res/values-v21/styles.xml.
 
+参考资料：http://blog.csdn.net/a396901990/article/details/40153035
+
