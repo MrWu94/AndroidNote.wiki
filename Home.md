@@ -53,6 +53,8 @@
 
 [Gradle 自动版本号以及自定义apk包名](https://github.com/AndroidPreView/AndroidNote/wiki/Gradle-%E8%87%AA%E5%8A%A8%E7%89%88%E6%9C%AC%E5%8F%B7%E4%BB%A5%E5%8F%8A%E8%87%AA%E5%AE%9A%E4%B9%89apk%E5%8C%85%E5%90%8D)
 
+[Android:Material design的一些理解](https://github.com/AndroidPreView/AndroidNote/wiki/Gradle-%E8%87%AA%E5%8A%A8%E7%89%88%E6%9C%AC%E5%8F%B7%E4%BB%A5%E5%8F%8A%E8%87%AA%E5%AE%9A%E4%B9%89apk%E5%8C%85%E5%90%8D)
+
 
 ## 计算机网络原理
 
