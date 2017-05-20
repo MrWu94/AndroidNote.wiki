@@ -17,6 +17,8 @@
 
 [Android-技巧](https://github.com/AndroidPreView/AndroidNote/wiki/Android-%E6%8A%80%E5%B7%A7)
 
+[Android技巧二](https://github.com/AndroidPreView/AndroidNote/wiki/Android-%E5%BC%80%E5%8F%91%E6%8A%80%E5%B7%A7%E4%BA%8C)
+
 [Android-样式的开发：shape](https://github.com/AndroidPreView/AndroidNote/wiki/Android-%E6%A0%B7%E5%BC%8F%E7%9A%84%E5%BC%80%E5%8F%91%EF%BC%9Ashape)
 
 [Android中一张图片占内存多大](https://github.com/AndroidPreView/AndroidNote/wiki/Android%E4%B8%AD%E4%B8%80%E5%BC%A0%E5%9B%BE%E7%89%87%E5%8D%A0%E5%86%85%E5%AD%98%E5%A4%9A%E5%A4%A7)
@@ -55,9 +57,10 @@
 
 [Android:Material design的一些理解](https://github.com/AndroidPreView/AndroidNote/wiki/Android:Material-design%E7%9A%84%E4%B8%80%E4%BA%9B%E7%90%86%E8%A7%A3)
 
-
-
 [Android:关于APK怎样签名以及为何签名](https://github.com/AndroidPreView/AndroidNote/wiki/%E5%85%B3%E4%BA%8EAPK%E7%AD%BE%E5%90%8D%E7%9A%84%E4%BB%8B%E7%BB%8D)
+
+
+
 
 ## 计算机网络原理
 
