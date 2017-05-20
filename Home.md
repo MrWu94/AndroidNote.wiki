@@ -56,6 +56,9 @@
 [Android:Material design的一些理解](https://github.com/AndroidPreView/AndroidNote/wiki/Android:Material-design%E7%9A%84%E4%B8%80%E4%BA%9B%E7%90%86%E8%A7%A3)
 
 
+
+[Android:关于APK怎样签名以及为何签名](https://github.com/AndroidPreView/AndroidNote/wiki/%E5%85%B3%E4%BA%8EAPK%E7%AD%BE%E5%90%8D%E7%9A%84%E4%BB%8B%E7%BB%8D)
+
 ## 计算机网络原理
 
 [Socket-怎样三次握手，怎样保持长连接](https://github.com/AndroidPreView/AndroidNote/wiki/Socket-%E6%80%8E%E6%A0%B7%E4%B8%89%E6%AC%A1%E6%8F%A1%E6%89%8B%EF%BC%8C%E6%80%8E%E6%A0%B7%E4%BF%9D%E6%8C%81%E9%95%BF%E8%BF%9E%E6%8E%A5)
