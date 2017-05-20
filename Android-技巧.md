@@ -13,6 +13,28 @@ Space控件是在Android 4.0中加入，是个空白的view，用于进行分隔
 (CharSequence str)这个方法是系统为我们提供的一个非常方便的判断一个CharSequence类型的
 参数是否为空的方法，这个方法的返回值是一个boolean，当括号内参数为（null）或者（""）时，返回true。
 
+android.text.TextUtils这个类就能胜任绝任多数的工作，比如：
+
+public static boolean isEmpty(@Nullable CharSequence str) 这个方法判断字符串非null且非空，在对字符串进行判断时可以不必if(str !=null && str.length() > 0)这样判断。
+
+public static CharSequence concat(CharSequence... text) 字符串连接。有很多字符串，你还在用＋拼接或自己new 一个StringBuffer\StringBuilder么？其实这个方法已经帮我们做好了，用StringBuilder实现，进行字符串拼接时可以考虑使用这个方法。而且支持SpannableString。
+
+public static boolean isDigitsOnly(CharSequence str)
+
+作者：gzw1993
+链接：https://www.zhihu.com/question/27140400/answer/91757401
+来源：知乎
+著作权归作者所有。商业转载请联系作者获得授权，非商业转载请注明出处。
+
+android.text.format.DateUtils 这个类是Android提供的格式化日期的工具类。相对于我们经常使用的SimpleDateFormat类来说，DateUtils已经处理好国际化相关的问题，而且还封装了一些很简便的方法。public static String formatDateTime(Context context, long millis, int flags)； 这个方法可以格式化日期和时间，接收三个参数，其中第三个参数flags决定输出后的格式，如果只输出日期的话：DateUtils.formatDateTime(context,millis,DateUtils.FORMAT_SHOW_DATE)如果想输出年或月等等格式的话，就在DateUtils找对应的flags就可以。但是如果想输出年、月、日、星期、日期等多重的结果的组合，可以通过|操作符来运算。DateUtils.formatDateTime(context, millis,
+        DateUtils.FORMAT_SHOW_YEAR | 
+                DateUtils.FORMAT_SHOW_DATE |
+                DateUtils.FORMAT_SHOW_WEEKDAY |
+                DateUtils.FORMAT_SHOW_TIME);
+输出的结果：2016年1月16日星期五 12:40
+
+
+
 ## Html.fromHtml()
 Android TextView使用HTML处理字体样式、显示图片等
 ```java
