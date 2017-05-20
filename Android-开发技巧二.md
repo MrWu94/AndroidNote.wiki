@@ -1,6 +1,9 @@
 
 ## 能用简单的布局就用简单的，特别是FrameLayout，它的layout_gravity属性非常好用。
 
+android:layout_gravity是设置控件相对父控件的位置
+android:gravity是设置控件内部的内容的位置，如button的text的位置设置就使用android:gravity
+
 ## View类的post和postDelayed方法
 
 稍微有点经验的安卓开发人员应该都知道View类的post和postDelayed方法。我们知道调用这个方法可以保证在UI线程中进行需要的操作，方便地进行异步通信。
