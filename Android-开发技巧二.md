@@ -1,0 +1,17 @@
+稍微有点经验的安卓开发人员应该都知道View类的post和postDelayed方法。我们知道调用这个方法可以保证在UI线程中进行需要的操作，方便地进行异步通信。
+
+｀｀｀
+public boolean post(Runnable action) {    
+  final AttachInfo attachInfo = mAttachInfo;
+  if (attachInfo != null) {       
+  return attachInfo.mHandler.post(action);
+  }    
+// Assume that post will succeed later       
+  ViewRootImpl.getRunQueue().post(action); 
+  return true;
+}
+｀｀｀
+
+意思是将任务添加到消息队列中，保证在UI线程执行。从本质上说，它还是依赖于以Handler、Looper、MessageQueue、Message为基础的异步消息处理机制。相对于新建Handler进行处理更加便捷。下面举一个常用的例子，比如在onCreate方法中获取某个view的宽高,而直接View#getWidth获取到的值是0。要知道View显示到界面上需要经历onMeasure、onLayout和onDraw三个过程，而View的宽高是在onLayout阶段才能最终确定的，而在Activity#onCreate中并不能保证View已经执行到了onLayout方法，也就是说Activity的声明周期与View的绘制流程并不是一一绑定。那为什么调用post方法就能起作用呢？首先MessageQueue是按顺序处理消息的，而在setContentView()后队列中会包含一条询问是否完成布局的消息，而我们的任务通过View#post方法被添加到队列尾部，保证了在layout结束以后才执行。
+
+参考：http://www.jianshu.com/p/b1d5e31e2011#
