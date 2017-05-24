@@ -21,4 +21,12 @@ public boolean post(Runnable action) {
 
 意思是将任务添加到消息队列中，保证在UI线程执行。从本质上说，它还是依赖于以Handler、Looper、MessageQueue、Message为基础的异步消息处理机制。相对于新建Handler进行处理更加便捷。下面举一个常用的例子，比如在onCreate方法中获取某个view的宽高,而直接View#getWidth获取到的值是0。要知道View显示到界面上需要经历onMeasure、onLayout和onDraw三个过程，而View的宽高是在onLayout阶段才能最终确定的，而在Activity#onCreate中并不能保证View已经执行到了onLayout方法，也就是说Activity的声明周期与View的绘制流程并不是一一绑定。那为什么调用post方法就能起作用呢？首先MessageQueue是按顺序处理消息的，而在setContentView()后队列中会包含一条询问是否完成布局的消息，而我们的任务通过View#post方法被添加到队列尾部，保证了在layout结束以后才执行。
 
+## Activity onUserLeaveHint()
+
+用户手动离开当前activity，会调用该方法，比如用户主动切换任务，短按home进入桌面等。系统自动切换activity不会调用此方法，如来电，灭屏等。
+
+activity无论分发按键事件、触摸事件或者轨迹球事件都会调用Activity#onUserInteraction()。<br> 
+如果你想知道用户用某种方式和你正在运行的activity交互，可以重写Activity#onUserInteraction()。 <br>
+所有调用Activity#onUserLeaveHint()的回调都会首先回调Activity#onUserInteraction()。 <br>
+
 参考：http://www.jianshu.com/p/b1d5e31e2011#
