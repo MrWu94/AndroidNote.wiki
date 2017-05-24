@@ -30,5 +30,19 @@ activity无论分发按键事件、触摸事件或者轨迹球事件都会调用
 所有调用Activity#onUserLeaveHint()的回调都会首先回调Activity#onUserInteraction()。 <br>
 
 Fragment在onAttach方法中接收回调：
+```java
+ @Override
+    public void onAttach(Activity activity) {
+        super.onAttach(activity);
+        try {
+            mPageSelectedListener = (PageSelectedListener) activity;
+            mMenuBtnOnclickListener = (MenuBtnOnClickListener) activity;
+            mCommitBtnOnClickListener = (CommitBtnOnClickListener) activity;
+        } catch (ClassCastException e) {
+            throw new ClassCastException(activity.toString() + "must implements listener");
+        }
+    }
+
+```
 
 参考：http://www.jianshu.com/p/b1d5e31e2011#
