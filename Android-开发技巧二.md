@@ -45,4 +45,10 @@ Fragment在onAttach方法中接收回调：
 
 ```
 
+## finish()跟System.exit(0)的区别
+
+首先一个Activity是有生命周期的，onCreate,onStart,onResume,onPause,onStop,onDestroy...
+
+finish是Activity的类，仅仅针对Activity，当调用finish()时，只是将活动推向后台，并没有立即释放内存，活动的资源并没有被清理；当调用System.exit(0)时，杀死了整个进程，这时候活动所占的资源也会被释放。
+
 参考：http://www.jianshu.com/p/b1d5e31e2011#
