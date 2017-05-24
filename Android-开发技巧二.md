@@ -29,4 +29,6 @@ activity无论分发按键事件、触摸事件或者轨迹球事件都会调用
 如果你想知道用户用某种方式和你正在运行的activity交互，可以重写Activity#onUserInteraction()。 <br>
 所有调用Activity#onUserLeaveHint()的回调都会首先回调Activity#onUserInteraction()。 <br>
 
+Fragment在onAttach方法中接收回调：
+
 参考：http://www.jianshu.com/p/b1d5e31e2011#
