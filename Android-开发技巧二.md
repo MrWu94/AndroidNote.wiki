@@ -51,4 +51,14 @@ Fragment在onAttach方法中接收回调：
 
 finish是Activity的类，仅仅针对Activity，当调用finish()时，只是将活动推向后台，并没有立即释放内存，活动的资源并没有被清理；当调用System.exit(0)时，杀死了整个进程，这时候活动所占的资源也会被释放。
 
+＃＃　requestCode 小于0
+两个activity传递数据和返回数据时，请求方的onActivityResult始终无响应，通过debug调试模式也没见调用该方法。查看了各种配置和程序代码，均未发现有错误之处。阅读API才发现requestCode >= 0才起作用。有时使用Activity.RESULT_OK，一样不回调，也是因为.RESULT_OK = -1。
+
+源码的startActivityForResult(Intent intent,int requestCode)的requestCode说明是 ： If >= 0, this code will be returned in onActivityResult() when the activity exits.
+
+重要的是这一句：如果用负值的requestCode和调用startActivity是一样的，所以代码不走startActivityForResult而是startActivity
+
+Using a negative requestCode is the same as calling 
+     * {@link #startActivity} (the activity is not launched as a sub-activity).
+
 参考：http://www.jianshu.com/p/b1d5e31e2011#
