@@ -21,11 +21,17 @@ public static CharSequence concat(CharSequence... text) 字符串连接。有很
 
 public static boolean isDigitsOnly(CharSequence str)
 
-android.text.format.DateUtils 这个类是Android提供的格式化日期的工具类。相对于我们经常使用的SimpleDateFormat类来说，DateUtils已经处理好国际化相关的问题，而且还封装了一些很简便的方法。public static String formatDateTime(Context context, long millis, int flags)； 这个方法可以格式化日期和时间，接收三个参数，其中第三个参数flags决定输出后的格式，如果只输出日期的话：DateUtils.formatDateTime(context,millis,DateUtils.FORMAT_SHOW_DATE)如果想输出年或月等等格式的话，就在DateUtils找对应的flags就可以。但是如果想输出年、月、日、星期、日期等多重的结果的组合，可以通过|操作符来运算。DateUtils.formatDateTime(context, millis,
+android.text.format.DateUtils 
+这个类是Android提供的格式化日期的工具类。相对于我们经常使用的SimpleDateFormat类来说，DateUtils已经处理好国际化相关的问题，而且还封装了一些很简便的方法。
+public static String formatDateTime(Context context, long millis, int flags)； 这个方法可以格式化日期和时间，接收三个参数，其中第三个参数flags决定输出后的格式，如果只输出日期的话：DateUtils.formatDateTime(context,millis,DateUtils.FORMAT_SHOW_DATE)如果想输出年或月等等格式的话，就在DateUtils找对应的flags就可以。但是如果想输出年、月、日、星期、日期等多重的结果的组合，可以通过|操作符来运算。
+
+```java
+DateUtils.formatDateTime(context, System.currentTimeMillis(),
         DateUtils.FORMAT_SHOW_YEAR | 
                 DateUtils.FORMAT_SHOW_DATE |
                 DateUtils.FORMAT_SHOW_WEEKDAY |
                 DateUtils.FORMAT_SHOW_TIME);
+```
 输出的结果：2016年1月16日星期五 12:40
 
 
