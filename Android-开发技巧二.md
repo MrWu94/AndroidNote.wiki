@@ -7,6 +7,7 @@ android:gravity是设置控件内部的内容的位置，如button的text的位�
 ## View类的post和postDelayed方法
 
 稍微有点经验的安卓开发人员应该都知道View类的post和postDelayed方法。我们知道调用这个方法可以保证在UI线程中进行需要的操作，方便地进行异步通信。
+
 ```java
 public boolean post(Runnable action) {    
   final AttachInfo attachInfo = mAttachInfo;
@@ -25,9 +26,11 @@ public boolean post(Runnable action) {
 
 用户手动离开当前activity，会调用该方法，比如用户主动切换任务，短按home进入桌面等。系统自动切换activity不会调用此方法，如来电，灭屏等。
 
-activity无论分发按键事件、触摸事件或者轨迹球事件都会调用Activity#onUserInteraction()。<br> 
-如果你想知道用户用某种方式和你正在运行的activity交互，可以重写Activity#onUserInteraction()。 <br>
-所有调用Activity#onUserLeaveHint()的回调都会首先回调Activity#onUserInteraction()。 <br>
+activity无论分发按键事件、触摸事件或者轨迹球事件都会调用Activity　#　onUserInteraction()。<br> 
+
+如果你想知道用户用某种方式和你正在运行的activity交互，可以重写Activity　#　onUserInteraction()。 <br>
+
+所有调用Activity#onUserLeaveHint()的回调都会首先回调　Activity#　onUserInteraction()。 <br>
 
 Fragment在onAttach方法中接收回调：
 ```java
