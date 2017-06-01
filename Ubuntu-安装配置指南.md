@@ -12,3 +12,5 @@ http://releases.ubuntu.com/
 
 1、微信
 https://github.com/geeeeeeeeek/electronic-wechat
+
+２、[unbutu更换下载源](http://mirrors.163.com/.help/ubuntu.html)
