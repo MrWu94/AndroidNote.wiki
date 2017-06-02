@@ -17,3 +17,5 @@ http://releases.ubuntu.com/
 3、[gradle please 快速找到最新版本](http://gradleplease.appspot.com/)
 
 ４、[在线发编译工具](http://apk-deguard.com/)
+
+５、[代理规则列表](https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt)
