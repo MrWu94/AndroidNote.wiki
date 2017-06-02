@@ -95,7 +95,7 @@
 ## 其他
 [OAuth2.0授权方式的理解](https://github.com/AndroidPreView/AndroidNote/wiki/OAuth2.0%E6%8E%88%E6%9D%83%E6%96%B9%E5%BC%8F%E7%9A%84%E7%90%86%E8%A7%A3)
 
-[Ubuntu-安装配置指南](https://github.com/AndroidPreView/AndroidNote/wiki/Ubuntu-%E5%AE%89%E8%A3%85%E9%85%8D%E7%BD%AE%E6%8C%87%E5%8D%97)
+[Ubuntu-安装配置指南](https://github.com/AndroidPreView/AndroidNote/wiki/Ubuntu-%E5%AE%89%E8%A3%85%E9%85%8D%E7%BD%AE%E6%8C%87%E5%8D%97%E4%BB%A5%E5%8F%8A%E5%BC%BA%E5%A4%A7%E5%B7%A5%E5%85%B7)
 
 
 [使用Git的感想](https://github.com/AndroidPreView/AndroidNote/wiki/%E4%BD%BF%E7%94%A8Git%E7%9A%84%E6%84%9F%E6%83%B3)
