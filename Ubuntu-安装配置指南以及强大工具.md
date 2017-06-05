@@ -19,3 +19,5 @@ http://releases.ubuntu.com/
 ４、[在线发编译工具](http://apk-deguard.com/)
 
 ５、[代理规则列表](https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt)
+
+6、[phoenix-usb-pro刷固件](https://androidmtk.com/flash-stock-rom-using-phoenix-usb-pro)
