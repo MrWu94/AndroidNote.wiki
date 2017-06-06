@@ -29,4 +29,4 @@
 
 FLAG_ACTIVITY_CLEAR_TOP标记常常和FLAG_ACTIVITY_NEW_TASK一起使用。用2个标记可以定位已存在的activity并让它处于可以响应intent的位置。
 
-参考：http://blog.csdn.net/xiaanming/article/details/9022109
+参考：https://developer.android.com/guide/topics/manifest/activity-element.html?hl=zh-cn
