@@ -59,6 +59,8 @@
 
 [Android:关于APK怎样签名以及为何签名](https://github.com/AndroidPreView/AndroidNote/wiki/%E5%85%B3%E4%BA%8EAPK%E7%AD%BE%E5%90%8D%E7%9A%84%E4%BB%8B%E7%BB%8D)
 
+[Android–taskAffinity属性](https://github.com/AndroidPreView/AndroidNote/wiki/Android%E4%B8%8BAffinities%E5%92%8CTask)
+
 
 
 
