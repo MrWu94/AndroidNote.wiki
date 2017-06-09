@@ -8,6 +8,8 @@ http://releases.ubuntu.com/
 
 [YUMI – Multiboot USB Creator](https://www.pendrivelinux.com/yumi-multiboot-usb-creator/)
 
+[rufus制作工具](http://rufus.akeo.ie/?locale=zh_CN)
+
 ## 软件
 
 1、[微信](https://github.com/geeeeeeeeek/electronic-wechat)
