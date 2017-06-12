@@ -25,3 +25,5 @@ http://releases.ubuntu.com/
 6、[phoenix-usb-pro刷固件](https://androidmtk.com/flash-stock-rom-using-phoenix-usb-pro)
 
 7、[Android源码阅读网站](http://androidxref.com/)
+
+8[Android源码创建仓库](https://www.gerritcodereview.com/)
