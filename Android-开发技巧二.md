@@ -64,4 +64,6 @@ finish是Activity的类，仅仅针对Activity，当调用finish()时，只是�
 Using a negative requestCode is the same as calling 
      * {@link #startActivity} (the activity is not launched as a sub-activity).
 
+[Gradle的Android插件version和Gradle的verion对应关系问题。](https://developer.android.google.cn/studio/releases/gradle-plugin.html)
+
 参考：http://www.jianshu.com/p/b1d5e31e2011#
