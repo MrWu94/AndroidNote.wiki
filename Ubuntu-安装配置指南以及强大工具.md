@@ -23,3 +23,5 @@ http://releases.ubuntu.com/
 ５、[代理规则列表](https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt)
 
 6、[phoenix-usb-pro刷固件](https://androidmtk.com/flash-stock-rom-using-phoenix-usb-pro)
+
+7、[Android源码阅读网站](http://androidxref.com/)
