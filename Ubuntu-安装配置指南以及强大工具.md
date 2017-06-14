@@ -27,4 +27,4 @@ http://releases.ubuntu.com/
 7、[Android源码阅读网站](http://androidxref.com/)
 
 8、[Android源码创建仓库](https://www.gerritcodereview.com/)
-9、[github建立](http://hacknical.com/dashboard/github)
+9、[github建立](http://hacknical.com/github/AndroidPreView?locale=zh)
