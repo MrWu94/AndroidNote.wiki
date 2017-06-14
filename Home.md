@@ -61,6 +61,8 @@
 
 [Android–taskAffinity属性](https://github.com/AndroidPreView/AndroidNote/wiki/Android%E4%B8%8BAffinities%E5%92%8CTask)
 
+[Android 2D图形的渲染的方式](https://github.com/AndroidPreView/AndroidNote/wiki/Android-%E5%9B%BE%E5%BD%A2%E7%9A%84%E6%B8%B2%E6%9F%93)
+
 
 
 
