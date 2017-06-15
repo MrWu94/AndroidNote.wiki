@@ -64,6 +64,9 @@
 [Android 2D图形的渲染的方式](https://github.com/AndroidPreView/AndroidNote/wiki/Android-%E5%9B%BE%E5%BD%A2%E7%9A%84%E6%B8%B2%E6%9F%93)
 
 
+[linux cat命令](https://github.com/AndroidPreView/AndroidNote/wiki/linux-cat%E5%91%BD%E4%BB%A4)
+
+
 
 
 ## 计算机网络原理
