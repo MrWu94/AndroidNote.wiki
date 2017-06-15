@@ -49,7 +49,7 @@ wget https://github.com/AndroidPreView/AndroidNote/archive/master.zip
 实例2：使用wget -O下载并以不同的文件名保存
 命令：
 ```
-:	wget -O androidnote.zip https://github.com/AndroidPreView/AndroidNote/archive/master.zip
+wget -O androidnote.zip https://github.com/AndroidPreView/AndroidNote/archive/master.zip
 ```
 
 实例3：使用wget –limit -rate限速下载
