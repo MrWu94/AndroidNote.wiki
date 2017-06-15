@@ -38,8 +38,11 @@ cat命令的用途是连接文件或标准输入并打印。这个命令常用�
 ## wget命令
 
 实例1：使用wget下载单个文件
+
 命令：
+```
 wget https://github.com/AndroidPreView/AndroidNote/archive/master.zip
+```
 说明：
 以下的例子是从网络下载一个文件并保存在当前目录，在下载的过程中会显示进度条，包含（下载完成百分比，已经下载的字节，当前下载速度，剩余下载时间）。
 
