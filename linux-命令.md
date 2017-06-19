@@ -126,5 +126,12 @@ tar -zcvf log.tar.gz log2012.log   打包后，以 gzip 压缩
 tar -zcvf log.tar.bz2 log2012.log  打包后，以 bzip2 压缩 
 在参数 f 之后的文件档名是自己取的，我们习惯上都用 .tar 来作为辨识。 如果加 z 参数，则以 .tar.gz 或 .tgz 来代表 gzip 压缩过的 tar包； 如果加 j 参数，则以 .tar.bz2 来作为tar包名。
 ```
+## pwd命令
+
+Linux中用 pwd 命令来查看”当前工作目录“的完整路径。 简单得说，每当你在终端进行操作时，你都会有一个当前工作目录。 
+在不太确定当前位置时，就会使用pwd来判定当前目录在文件系统内的确切位置。
+```
+pwd -P
+```
 
 参考：http://www.cnblogs.com/peida/archive/2012/12/06/2804323.html
