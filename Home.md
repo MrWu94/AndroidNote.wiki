@@ -66,7 +66,7 @@
 
 [linux 命令](https://github.com/AndroidPreView/AndroidNote/wiki/linux-%E5%91%BD%E4%BB%A4)
 
-
+[关于 Android 应用多进程的整理](https://github.com/AndroidPreView/AndroidNote/wiki/%E5%85%B3%E4%BA%8E-Android-%E5%BA%94%E7%94%A8%E5%A4%9A%E8%BF%9B%E7%A8%8B%E7%9A%84%E6%95%B4%E7%90%86)
 
 
 ## 计算机网络原理
