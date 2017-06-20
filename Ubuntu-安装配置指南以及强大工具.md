@@ -31,3 +31,5 @@ http://releases.ubuntu.com/
 9、[github建立](http://hacknical.com/github/AndroidPreView?locale=zh)
 
 10、[在线ps](https://uzer.me/)
+
+11、[android 不同 CPU 和架构的 ABI 设置](https://developer.android.com/ndk/guides/abis.html)
