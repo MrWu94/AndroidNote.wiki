@@ -55,7 +55,7 @@ SQLite容易被锁
 按需初始化可以选择简单的if else判断，也可以结合工厂模式
 一些简单的代码示例
 
-获取当前的进程名
+## 获取当前的进程名
 ```
 private String getCurrentProcessName() {
     String currentProcName = "";
@@ -70,9 +70,9 @@ private String getCurrentProcessName() {
     return currentProcName;
 }
 ```
-基本的进程初始化类
+## 基本的进程初始化类
 
-这个类用来每个进程共用的业务初始化逻辑。
+## 这个类用来每个进程共用的业务初始化逻辑。
 
 ```
 public class AppInitialization {
@@ -82,7 +82,7 @@ public class AppInitialization {
     }
 }
 ```
-工厂模式的应用
+## 工厂模式的应用
 
 
 ```
@@ -116,7 +116,7 @@ public class AppInitFactory {
     }
 }
 ```
-具体的调用时的代码
+## 具体的调用时的代码
 
 ```
 public class MyApplication extends Application{
@@ -146,7 +146,7 @@ public class MyApplication extends Application{
 如有必要，可以通过配置largeHeap尝试解决
 除了内存限制之外，还需要考虑是否真的需要独立于主进程来执行某些操作。
 
-关于android:process的其他问题
+## 关于android:process的其他问题
 
 在android:process部分我们提到，如果这个属性值以小写字母开头，那么就是全局的进程，可以被其他应用共用。
 
