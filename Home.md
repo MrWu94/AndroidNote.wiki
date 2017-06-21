@@ -68,6 +68,7 @@
 
 [关于 Android 应用多进程的整理](https://github.com/AndroidPreView/AndroidNote/wiki/%E5%85%B3%E4%BA%8E-Android-%E5%BA%94%E7%94%A8%E5%A4%9A%E8%BF%9B%E7%A8%8B%E7%9A%84%E6%95%B4%E7%90%86)
 
+[Android 哪些操作在子线程中进行](https://github.com/AndroidPreView/AndroidNote/wiki/Android-%E5%93%AA%E4%BA%9B%E6%93%8D%E4%BD%9C%E5%9C%A8%E5%AD%90%E7%BA%BF%E7%A8%8B)
 
 ## 计算机网络原理
 
