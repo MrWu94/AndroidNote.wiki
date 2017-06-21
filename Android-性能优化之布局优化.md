@@ -1,6 +1,6 @@
-##include重用 merge减少布局层级 ViewStub延迟加载
+## include重用 merge减少布局层级 ViewStub延迟加载
 
-##1、< include/>重用
+## 1、< include/>重用
 
 比如我们要写一个TitleBar（title_bar_layout.xml）,是这样子的。
 
@@ -46,7 +46,7 @@
     <include layout="@layout/title_bar_layout" />
 </FrameLayout>
 ```
-##2、< merge/>减少视图层级
+## 2、< merge/>减少视图层级
 为什么要减少视图层级，在加载布局的时候，rinflater是通过深度优先遍历来构造视图树，每解析到一个View，就会递归调用rinflater,直到这条路径的最后一个元素，然后再回溯过来将每一个View添加到他们的parent中，整个View树构建完毕。在使用了include后可能导致布局嵌套过多，出现不必要的layout节点，从而导致解析变慢。这个时候我们可以使用< merge/>标签。< merge/>标签可用于两种典型情况：<br>
 
 布局顶结点是FrameLayout且不需要设置background或padding等属性，可以用merge代替，因为Activity内容试图的parent view就是个FrameLayout，所以可以用merge消除只剩一个。<br>
@@ -92,7 +92,7 @@
 </merge>
 ```
 
-##ViewStub延迟加载
+## ViewStub延迟加载
 
 延迟加载意味着我们可以分批次的将一个Layout中的View解析加载到内存，比如说，我们最先加载Loading的布局，等待网络请求，然后加载常规展示的布局，当网络请求发生错误或者空数据的时候，加载错误布局。分批次加载减轻了CPU和GPU的负担，ViewStub 是一个轻量的视图，不需要大小信息，也不会在被加入的 Layout 中绘制任何东西。ViewStub可见或是被inflate了，ViewStub就不存在了，取而代之的是被inflate的Layout。所以它也被称做惰性控件。
 ```xml
@@ -130,7 +130,7 @@ public void showEmptyView() {
 ```
 现在你可能会问，ViewStub和View.GONE的区别。他们的共同点是一开始的时候都不会显示，但是View.GONE在布局加载的时候，就已经添加到布局树上了，而ViewStub只会在显示的时候才会渲染布局。最后注意ViewStub加载的布局中不能有merge。
 
-###如何优化?
+## 如何优化?
 
 减少布局的层级,合理的使用include,merge,ViewStub</br>
 自定义组件的onDraw()中避免大量创建临时对象,比如String,以免频繁触发GC</br>
