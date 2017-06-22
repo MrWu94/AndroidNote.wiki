@@ -33,3 +33,5 @@ http://releases.ubuntu.com/
 10、[在线ps](https://uzer.me/)
 
 11、[android 不同 CPU 和架构的 ABI 设置](https://developer.android.com/ndk/guides/abis.html)
+
+12、[反编译apk：代验证](http://www.gda.wiki:9090/)
