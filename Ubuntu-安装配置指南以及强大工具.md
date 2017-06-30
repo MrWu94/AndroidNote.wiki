@@ -35,3 +35,5 @@ http://releases.ubuntu.com/
 11、[android 不同 CPU 和架构的 ABI 设置](https://developer.android.com/ndk/guides/abis.html)
 
 12、[反编译apk：代验证](http://www.gda.wiki:9090/)
+
+13、[为Nexus5编译AndroidL固件](http://androidperformance.com/2015/02/04/build-rom-for-nexus5.html)
