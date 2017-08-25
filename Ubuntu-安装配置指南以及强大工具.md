@@ -39,3 +39,7 @@ http://releases.ubuntu.com/
 13、[为Nexus5编译AndroidL固件](http://androidperformance.com/2015/02/04/build-rom-for-nexus5.html)
 
 14、[30+ Kickass Tools to Develop Android Apps Like a Pro](https://blog.aritraroy.in/30-kickass-tools-to-develop-android-apps-like-a-pro-191e52b9419b)
+
+15、[Android 开发最佳实践](https://github.com/futurice/android-best-practices/blob/master/translations/Chinese/README.cn.md)
+
+16、[android-guidelines](https://github.com/ribot/android-guidelines/blob/master/project_and_code_guidelines.md)
