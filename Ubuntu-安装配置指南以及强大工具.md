@@ -43,3 +43,7 @@ http://releases.ubuntu.com/
 15、[Android 开发最佳实践](https://github.com/futurice/android-best-practices/blob/master/translations/Chinese/README.cn.md)
 
 16、[android-guidelines](https://github.com/ribot/android-guidelines/blob/master/project_and_code_guidelines.md)
+
+17、[跨鼠标神器](https://symless.com/synergy)
+
+18、[screenshot psd 分离出所有图片架构图层]()
