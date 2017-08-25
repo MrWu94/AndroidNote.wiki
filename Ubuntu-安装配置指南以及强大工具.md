@@ -37,3 +37,5 @@ http://releases.ubuntu.com/
 12、[反编译apk：代验证](http://www.gda.wiki:9090/)
 
 13、[为Nexus5编译AndroidL固件](http://androidperformance.com/2015/02/04/build-rom-for-nexus5.html)
+
+14、[30+ Kickass Tools to Develop Android Apps Like a Pro](https://blog.aritraroy.in/30-kickass-tools-to-develop-android-apps-like-a-pro-191e52b9419b)
