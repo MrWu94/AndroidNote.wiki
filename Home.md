@@ -96,6 +96,8 @@
 
 [线程池参数的最佳讲解](https://github.com/AndroidPreView/AndroidNote/wiki/%E7%BA%BF%E7%A8%8B%E6%B1%A0%E5%8F%82%E6%95%B0%E7%9A%84%E6%9C%80%E4%BD%B3%E8%AE%B2%E8%A7%A3)
 
+[Java的双亲委派模型](https://github.com/AndroidPreView/AndroidNote/wiki/Java%E5%8F%8C%E4%BA%B2%E5%A7%94%E6%B4%BE%E6%A8%A1%E5%9E%8B)
+
 ##  面试
 
 [Android-面试一些问题](https://github.com/AndroidPreView/AndroidNote/wiki/Android-%E9%9D%A2%E8%AF%95%E4%B8%80%E4%BA%9B%E9%97%AE%E9%A2%98)
