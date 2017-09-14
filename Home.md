@@ -70,6 +70,8 @@
 
 [Android 哪些操作在子线程中进行](https://github.com/AndroidPreView/AndroidNote/wiki/Android-%E5%93%AA%E4%BA%9B%E6%93%8D%E4%BD%9C%E5%9C%A8%E5%AD%90%E7%BA%BF%E7%A8%8B)
 
+[Fragment为什么需要空的构造方法](https://github.com/AndroidPreView/AndroidNote/wiki/Fragment%E4%B8%BA%E4%BB%80%E4%B9%88%E9%9C%80%E8%A6%81%E7%A9%BA%E7%9A%84%E6%9E%84%E9%80%A0%E6%96%B9%E6%B3%95)
+
 ## 计算机网络原理
 
 [Socket-怎样三次握手，怎样保持长连接](https://github.com/AndroidPreView/AndroidNote/wiki/Socket-%E6%80%8E%E6%A0%B7%E4%B8%89%E6%AC%A1%E6%8F%A1%E6%89%8B%EF%BC%8C%E6%80%8E%E6%A0%B7%E4%BF%9D%E6%8C%81%E9%95%BF%E8%BF%9E%E6%8E%A5)
