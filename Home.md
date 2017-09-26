@@ -72,6 +72,8 @@
 
 [Fragment为什么需要空的构造方法](https://github.com/AndroidPreView/AndroidNote/wiki/Fragment%E4%B8%BA%E4%BB%80%E4%B9%88%E9%9C%80%E8%A6%81%E7%A9%BA%E7%9A%84%E6%9E%84%E9%80%A0%E6%96%B9%E6%B3%95)
 
+[使用nginx、tomcat搭建静态网站](https://github.com/AndroidPreView/AndroidNote/wiki/%E4%BD%BF%E7%94%A8nginx%E3%80%81tomcat%E6%90%AD%E5%BB%BA%E9%9D%99%E6%80%81%E7%BD%91%E7%AB%99)
+
 ## 计算机网络原理
 
 [Socket-怎样三次握手，怎样保持长连接](https://github.com/AndroidPreView/AndroidNote/wiki/Socket-%E6%80%8E%E6%A0%B7%E4%B8%89%E6%AC%A1%E6%8F%A1%E6%89%8B%EF%BC%8C%E6%80%8E%E6%A0%B7%E4%BF%9D%E6%8C%81%E9%95%BF%E8%BF%9E%E6%8E%A5)
