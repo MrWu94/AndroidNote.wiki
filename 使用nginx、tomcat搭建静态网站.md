@@ -20,7 +20,7 @@
 
 ```
 $ yum install nginx
-``
+```
 
 
 ## Nginx 配置
@@ -124,11 +124,14 @@ yun install java-1.7.0-openjdk* -y
 
 
 下面再安装个tomcat，tomcat我们下载一个压缩包就好。在tomcat官网，找到我们需要下载版本的地址：
+
 ```
 wget http://mirror.bit.edu.cn/apache/tomcat/tomcat-7/v7.0.81/bin/apache-tomcat-7.0.81.tar.gz
-``
+```
+
 ## 接下来解压：
-``
+
+```
 tar -zxf apache-tomcat-7.0.81.tar.gz 
 ```
 ## 解压完成，我们进入bin目录，启动看看：
@@ -155,4 +158,8 @@ vi hello.html
 
 或者直接用git clone项目到此，此时你改变了项目，可以使用git更新，无须操作vi
 ```
-参考：https://showzeng.itscoder.com/nginx/2016/10/03/use-nginx-to-deploy-static-pages-easily
+参考：
+
+https://showzeng.itscoder.com/nginx/2016/10/03/use-nginx-to-deploy-static-pages-easily
+
+https://mp.weixin.qq.com/s/3IvKj4D78MVVJQT4ApHl9Q
