@@ -139,4 +139,71 @@ public void showEmptyView() {
 考虑使用性能更高的组件,比如推荐使用RecycleView来代替ListView,
 ###使用staticlayout来实现自动换行</br>
 
-参考：http://www.jianshu.com/p/c0e0cca14162
+
+## 针对代码优化 
+## 无用代码扫描
+
+同无用资源扫描方式一样，可以针对无用的代码进行扫描，这里需要关注的一点就是在插件里面通过反射的方法调用的主应用的一些类和方法是不能删除的。
+
+也可以使用SonarQube扫描无用类，以及不同类里面的重复代码。
+
+详情请参考：
+https://github.com/SonarSource/sonarqube 
+
+## 针对整体优化  
+##  签名方式
+
+Google在Android7.0系统提供了新的apksigner签名工具，相比使用java提供的jarsigner签名工具，APK体积可以减小约5%（依赖文件数量）。
+
+对比未签名的APK，用jarsigner签名工具签名，APK里面所有压缩后的文件和文件夹体积都增大了；而apksigner签名工具签名，除了META_INF文件夹增大了以外，其它文件和文件夹的大小都没有改变。
+
+## 产生上述变化的原因是：
+
+jarsigner是针对每个文件进行了签名，然后针对签名后的文件计算摘要，并写入到META-INF文件夹下的MANIFEST.MF文件里面；而apksigner直接计算所有文件的摘要，写入MANIFEST.MF文件。
+
+新的apksigner工具，已经集成到Android 7.0 SDK中了，使用方法可以参考官方文档：
+https://developer.android.com/studio/command-line/apksigner.html
+
+## 针对整体优化  
+## 7ZIP压缩
+
+一般情况下面，AS直接编译生成的APK里面，.arsc文件是没有进行任何压缩的，前文中APK组成部分的第一张图就可以看出。
+
+下面，我们来解压APK，重新用7zip进行压缩，就会发现几乎所有文件都变小了，特别是.arsc文件，减小的比较多。
+
+## 针对资源优化  
+## 优化库中资源
+
+通常在大型的项目中，都会引入很多系统库和第三方的库。
+
+比如低版本兼容库V4、V7、网络请求库、图片处理库等，如果库中包含一些大图，而我们并不会用到，就可以采用1x1的透明图片替代，达到既能编译通过，又可以缩小库体积的目的。
+
+arsc文件优化 
+
+在剔除R文件小节中，大家已经看到了.arsc文件内容格式。在整体优化小节中，已经对.arsc进行了比较大的优化，接下来分析一下其它优化方式。
+
+可以采用混淆来缩减资源文件的名称，以及移除未使用的备用资源等方式来优化.arsc文件。如何移除未使用的备用资源，gradle里面
+
+增加如下配置：
+
+```
+android {
+    defaultConfig {
+        ...
+            resConfigs "zh", "zh_CN", "zh_HK", "zh_MO", "zh_TW", "en"
+    }
+}
+```
+通过该方式，爱奇艺客户端包体积可以缩减100多KB。
+
+
+## 针对代码优化 
+## 剔除R文件
+
+ 随着项目中资源的增加，会发现生成的dex文件里面R.class文件越来越大。我们知道真正使用资源的地方都是以R.xxx.xxx这种方式访问的，而R.xxx.xx是对应于.arsc文件里面的一个常量值。arsc里面的内容具体如下：
+
+参考：
+
+http://www.jianshu.com/p/c0e0cca14162
+
+https://mp.weixin.qq.com/s/xVCJ-MMt1KSO7kpN4CFXBQ
