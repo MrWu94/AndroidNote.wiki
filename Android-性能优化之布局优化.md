@@ -200,7 +200,11 @@ android {
 ## 针对代码优化 
 ## 剔除R文件
 
- 随着项目中资源的增加，会发现生成的dex文件里面R.class文件越来越大。我们知道真正使用资源的地方都是以R.xxx.xxx这种方式访问的，而R.xxx.xx是对应于.arsc文件里面的一个常量值。arsc里面的内容具体如下：
+ 随着项目中资源的增加，会发现生成的dex文件里面R.class文件越来越大。我们知道真正使用资源的地方都是以R.xxx.xxx这种方式访问的，而R.xxx.xx是对应于.arsc文件里面的一个常量值。
+
+
+具体查看：https://github.com/meili/ThinRPlugin
+
 
 参考：
 
