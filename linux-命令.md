@@ -133,5 +133,11 @@ Linux中用 pwd 命令来查看”当前工作目录“的完整路径。 简单
 ```
 pwd -P
 ```
+## file命令
 
+显示文件的属性
+
+```
+file 文件
+```
 参考：http://www.cnblogs.com/peida/archive/2012/12/06/2804323.html
