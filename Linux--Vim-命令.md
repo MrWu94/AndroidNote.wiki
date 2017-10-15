@@ -152,4 +152,26 @@ vim filename进入vim模式.
 
 如果有所改动但是又不想保存则输入:q!,不然会提示有错误.
 
+## 移动
+
+“h” to go left, 往左
+
+“j” to go down, 往下
+
+“k” to go up, 往上
+
+“l” to go right. 往下
+
+
+## 退出
+
+:wq<Enter> 保存修改并退出
+
+:q!<Enter> 退出但不保存修改
+
+## vim 模式
+
+在vim模式下输入:help可以进入help界面
+
+
 参考：http://www.cnblogs.com/peida/archive/2012/12/06/2804323.html
