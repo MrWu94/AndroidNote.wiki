@@ -140,4 +140,16 @@ pwd -P
 ```
 file 文件
 ```
+## Vim
+
+vim filename进入vim模式.
+
+输入a或者i,进入编辑模式.
+
+按Esc退出编辑模式.
+
+如果要保存,在浏览模式下输入:wq,保存并退出.
+
+如果有所改动但是又不想保存则输入:q!,不然会提示有错误.
+
 参考：http://www.cnblogs.com/peida/archive/2012/12/06/2804323.html
