@@ -22,5 +22,5 @@ addNetworkInterceptor（网络拦截器）：
 
 4，携带请求来访问连接.
 
-详情请看：[Okhttp-wiki 之 Interceptors 拦截](http://www.jianshu.com/p/2710ed1e6b48)器
+详情请看：[Okhttp-wiki 之 Interceptors 拦截器](http://www.jianshu.com/p/2710ed1e6b48)
 
