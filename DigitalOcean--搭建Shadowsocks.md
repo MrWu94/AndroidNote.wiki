@@ -76,7 +76,7 @@ reboot
 ssh root@ip     
 ```  
 
-##　SwitchyOmega的使用
+## SwitchyOmega的使用
 
 ![](https://github.com/AndroidPreView/AndroidNote/blob/master/blog/blogpicture/auto-switch.png)
 
