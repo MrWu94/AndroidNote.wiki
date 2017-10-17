@@ -75,6 +75,11 @@ reboot
 ```
 ssh root@ip     
 ```  
+
+##　SwitchyOmega的使用
+
+
+
      
 使用我的推荐链接:你会得到10美刀,何乐而不为.<br>
 http://www.digitalocean.com/?refcode=c24dd0493f09         
