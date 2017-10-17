@@ -78,7 +78,11 @@ ssh root@ip
 
 ##　SwitchyOmega的使用
 
-添加：https://github.com/gfwlist/gfwlist
+[](https://github.com/AndroidPreView/AndroidNote/blob/master/blog/blogpicture/auto-switch.png)
+
+[](https://github.com/AndroidPreView/AndroidNote/blob/master/blog/blogpicture/ss.png)
+
+之后添加：https://github.com/gfwlist/gfwlist
 
 
 
