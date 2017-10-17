@@ -78,6 +78,8 @@ ssh root@ip
 
 ##　SwitchyOmega的使用
 
+添加：https://github.com/gfwlist/gfwlist
+
 
 
      
