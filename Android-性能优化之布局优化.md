@@ -185,6 +185,9 @@ https://developer.android.com/studio/command-line/apksigner.html
 
 7. 将后缀改为APK即可
 
+出现　adb - [INSTALL_PARSE_FAILED_UNEXPECTED_EXCEPTION]　未签名的应用安装失败。
+
+
 ##　从命令行构建和签署您的应用
 不需要 Android Studio 也可以签署您的应用。您可以通过 apksigner 工具从命令行签署您的应用，或在构建期间配置 Gradle 来签署您的应用。无论使用哪一个方式，您必须首先使用 keytool 生成一个私钥。例如：
 
