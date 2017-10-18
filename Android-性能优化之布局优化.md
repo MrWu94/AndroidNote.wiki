@@ -162,10 +162,29 @@ Google在Android7.0系统提供了新的apksigner签名工具，相比使用java
 jarsigner是针对每个文件进行了签名，然后针对签名后的文件计算摘要，并写入到META-INF文件夹下的MANIFEST.MF文件里面；而apksigner直接计算所有文件的摘要，写入MANIFEST.MF文件。
 
 新的apksigner工具，已经集成到Android 7.0 SDK中了，使用方法可以参考官方文档：
+
 https://developer.android.com/studio/command-line/apksigner.html
 
 ## 针对整体优化  
+
 ## 7ZIP压缩
+
+我们知道Apk文件实际上就是一个Zip文件。Android SDK的打包工具apkbuilder采用的是Deflate算法将Android App的代码、资源等文件进行压缩，压缩成Zip格式，然后签名发布。
+
+既然是压缩，那能不能改进其压缩方式，获取更小的Apk文件？通过分析Apk打包的流程图我们可以发现SignedJarBuilder类对整个工程包括代码Dex和一些压缩的资源、文件进行压缩，使用的是JDK中zip包下提供的算法。
+
+简单的方式我们可以在不改变App编译器工作的情况下，对生成的Apk文件进行二次压缩，同样使用Deflate算法，但是将压缩等级从标准提升到极限压缩。提高压缩级别可在不对Apk包本身的内容做任何修改的情况下得到更小的Apk。
+
+##备注：
+
+需要注意这样极限压缩之后的签名被破坏，需要重新签名。
+
+Android平台对Apk安装包的解压算法只支持Deflate算法，其它算法如LZMA，虽然压缩率更好，但是由于Android平台默认不支持，所以如果采用这种算法压缩Apk，会导致Apk无法安装。
+
+目前在Mac上没发现好用的7Zip压缩软件，需要在Windows下使用。
+
+
+
 
 一般情况下面，AS直接编译生成的APK里面，.arsc文件是没有进行任何压缩的，前文中APK组成部分的第一张图就可以看出。
 
