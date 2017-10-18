@@ -185,6 +185,48 @@ https://developer.android.com/studio/command-line/apksigner.html
 
 7. 将后缀改为APK即可
 
+##　从命令行构建和签署您的应用
+不需要 Android Studio 也可以签署您的应用。您可以通过 apksigner 工具从命令行签署您的应用，或在构建期间配置 Gradle 来签署您的应用。无论使用哪一个方式，您必须首先使用 keytool 生成一个私钥。例如：
+
+```
+keytool -genkey -v -keystore my-release-key.jks
+-keyalg RSA -keysize 2048 -validity 10000 -alias my-alias
+```
+注：keytool 位于 JDK 中的 bin/ 目录中。要从 Android Studio 查找您的 JDK，选择 File > Project Structure，然后点击 SDK Location，您将看到 JDK location。
+
+本示例会提示您输入密钥库和密钥的密码，并为您的密钥提供“Distinguished Name”字段。随后，它生成一个名为 my-release-key.jks 的密钥库文件，将它保存在当前目录中（您可以根据需要移动它）。此密钥库包含一个有效期为 10,000 天的密钥。
+
+现在，您可以构建一个未签署的 APK 并手动签署它，也可以配置 Gradle 以签署您的 APK。
+
+##　构建未签署 APK 并手动签署它
+打开命令行，然后导航至项目的根目录 - 在 Android Studio 中，选择 View > Tool Windows > Terminal。然后调用 assembleRelease 任务：
+
+```
+gradlew assembleRelease
+```
+
+这将在 project_name/module_name/build/outputs/apk/ 中创建一个名为 module_name-unsigned.apk 的 APK。此 APK 此时处于未签署且未对齐的状态，使用您的私钥签署后才能安装。
+使用 zipalign 对齐未签署的 APK：
+
+```
+zipalign -v -p 4 my-app-unsigned.apk my-app-unsigned-aligned.apk
+```
+zipalign 可以确保所有未压缩的数据的开头均相对于文件开头部分执行特定的字节对齐，这样可减少应用消耗的 RAM 量。
+通过 apksigner 使用您的私钥签署 APK：
+
+```
+apksigner sign --ks my-release-key.jks --out my-app-release.apk my-app-unsigned-aligned.apk
+```
+在本例中，在使用单密钥库文件 my-release-key.jks 中存储的私钥和证书签署 APK 后，将以 my-app-release.apk 的形式输出签署的 APK。
+apksigner 工具支持其他签署选项，包括使用单独的私钥和证书文件签署 APK 文件和使用多个签署人签署 APK。有关更多详情，请参阅 apksigner 参考。
+注：要使用 apksigner 工具，您必须已安装 Android SDK Build Tool 的修订版 24.0.3 或更高版本。您可以使用 SDK 管理器更新此软件包。
+
+验证您的 APK 是否已签署：
+
+```
+apksigner verify my-app-release.apk
+```
+
 ## 针对资源优化  
 ## 优化库中资源
 
