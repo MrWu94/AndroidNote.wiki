@@ -175,7 +175,7 @@ https://developer.android.com/studio/command-line/apksigner.html
 
 简单的方式我们可以在不改变App编译器工作的情况下，对生成的Apk文件进行二次压缩，同样使用Deflate算法，但是将压缩等级从标准提升到极限压缩。提高压缩级别可在不对Apk包本身的内容做任何修改的情况下得到更小的Apk。
 
-##备注：
+##　备注：
 
 需要注意这样极限压缩之后的签名被破坏，需要重新签名。
 
