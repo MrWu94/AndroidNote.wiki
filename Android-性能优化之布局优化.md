@@ -171,6 +171,20 @@ https://developer.android.com/studio/command-line/apksigner.html
 
 下面，我们来解压APK，重新用7zip进行压缩，就会发现几乎所有文件都变小了，特别是.arsc文件，减小的比较多。
 
+1. 将APK包解压到文件夹
+
+2. 全选所有文件，右键“添加到压缩包”
+
+3.“压缩格式”必须“zip”
+
+4.“压缩等级”选择“极限压缩”
+
+5.“压缩方法”必须“Deflate”（试了Deflate64,BZip2,LZMA,PPMd都无法正常安装）
+
+6.“单词大小”选择“256”
+
+7. 将后缀改为APK即可
+
 ## 针对资源优化  
 ## 优化库中资源
 
