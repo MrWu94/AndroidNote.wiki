@@ -76,6 +76,8 @@
 
 [Android 设置应用的底部导航栏(虚拟按键)背景颜色](https://github.com/AndroidPreView/AndroidNote/wiki/Android-%E8%AE%BE%E7%BD%AE%E5%BA%94%E7%94%A8%E7%9A%84%E5%BA%95%E9%83%A8%E5%AF%BC%E8%88%AA%E6%A0%8F(%E8%99%9A%E6%8B%9F%E6%8C%89%E9%94%AE)%E8%83%8C%E6%99%AF%E9%A2%9C%E8%89%B2)
 
+[RxJava 中 flatMap 和 concatMap 有什么区别？](https://github.com/AndroidPreView/AndroidNote/wiki/RxJava-%E4%B8%AD-flatMap-%E5%92%8C-concatMap-%E6%9C%89%E4%BB%80%E4%B9%88%E5%8C%BA%E5%88%AB%EF%BC%9F)
+
 ## 计算机网络原理
 
 [Socket-怎样三次握手，怎样保持长连接](https://github.com/AndroidPreView/AndroidNote/wiki/Socket-%E6%80%8E%E6%A0%B7%E4%B8%89%E6%AC%A1%E6%8F%A1%E6%89%8B%EF%BC%8C%E6%80%8E%E6%A0%B7%E4%BF%9D%E6%8C%81%E9%95%BF%E8%BF%9E%E6%8E%A5)
