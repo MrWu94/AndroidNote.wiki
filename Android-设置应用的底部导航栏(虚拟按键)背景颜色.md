@@ -21,13 +21,13 @@ public abstract void setNavigationBarColor(@ColorInt int color);
 我们如何得到PhoneWindow对象呢？
 
 ```java
-//在Activity中有这样一个Api：  
+//在Activity 类中有这样一个Api：  
 public Window getWindow() {  
     return mWindow;  
 }  
 ```
 
-这个mWindow对象在Activity的attach方法中进行了实例化：
+这个mWindow对象在Activity 类的attach方法中进行了实例化：
 
 ```java
 final void attach(Context context, ActivityThread aThread,  
