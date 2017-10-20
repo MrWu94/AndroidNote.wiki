@@ -1,4 +1,4 @@
-[](https://github.com/AndroidPreView/AndroidNote/blob/master/blog/blogpicture/devices_displays_density.png)
+![](https://github.com/AndroidPreView/AndroidNote/blob/master/blog/blogpicture/devices_displays_density.png)
 
 dp是虚拟像素，在不同的像素密度的设备上会自动适配，比如:
 
