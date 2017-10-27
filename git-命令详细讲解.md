@@ -97,6 +97,12 @@ reset 是在正常的commit历史中,删除了指定的commit,这时 HEAD 是向
 
 ## 总结:git revert是撤销每次提交，git reset是撤销每次的操作。
 
+我认为学习git最好的方式就是动手实践，逐步认识每一个命令的含义，不断使用git log --graph命令观察git flow的变化，知行而一。
+
+推荐一个使用动画的效果演示git工作的流程一个网站，强烈推荐
+
+https://learngitbranching.js.org/?demo
+
 参考：http://yijiebuyi.com/blog/8f985d539566d0bf3b804df6be4e0c90.html
 
 
