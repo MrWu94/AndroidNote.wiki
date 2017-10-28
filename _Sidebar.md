@@ -1,3 +1,5 @@
+[[Home]]
+
 ## Android 开发录
 
 - [Android-开发：开始一个项目前，做好哪些准备可以事半功倍？](https://github.com/AndroidPreView/AndroidNote/wiki/Android-%E5%BC%80%E5%8F%91%EF%BC%9A%E5%BC%80%E5%A7%8B%E4%B8%80%E4%B8%AA%E9%A1%B9%E7%9B%AE%E5%89%8D%EF%BC%8C%E5%81%9A%E5%A5%BD%E5%93%AA%E4%BA%9B%E5%87%86%E5%A4%87%E5%8F%AF%E4%BB%A5%E4%BA%8B%E5%8D%8A%E5%8A%9F%E5%80%8D%EF%BC%9F)
