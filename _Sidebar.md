@@ -126,7 +126,6 @@
 
 - [善用tools](https://github.com/AndroidPreView/AndroidNote/wiki/%E5%96%84%E7%94%A8tools)
 
-- [学习过程中遇到的生词]
-(https://github.com/AndroidPreView/AndroidNote/wiki/%E5%AD%A6%E4%B9%A0%E8%BF%87%E7%A8%8B%E4%B8%AD%E9%81%87%E5%88%B0%E7%9A%84%E7%94%9F%E8%AF%8D)
+- [学习过程中遇到的生词](https://github.com/AndroidPreView/AndroidNote/wiki/%E5%AD%A6%E4%B9%A0%E8%BF%87%E7%A8%8B%E4%B8%AD%E9%81%87%E5%88%B0%E7%9A%84%E7%94%9F%E8%AF%8D)
 
 
