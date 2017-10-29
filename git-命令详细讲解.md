@@ -115,6 +115,8 @@ rebase 是在分支之间合并工作的第二种方法。rebase 就是取出一
 
 https://learngitbranching.js.org/?demo
 
+[git flow备忘清单](http://danielkummer.github.io/git-flow-cheatsheet/index.zh_CN.html)
+
 参考：http://yijiebuyi.com/blog/8f985d539566d0bf3b804df6be4e0c90.html
 
 
