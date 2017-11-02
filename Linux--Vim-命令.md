@@ -140,6 +140,18 @@ pwd -P
 ```
 file 文件
 ```
+## 管道
+简单来说, Linux 中管道的作用是将上一个命令的输出作为下一个命令的输入, 像 pipe 一样将各个命令串联起来执行, 管道的操作符是 |
+比如, 我们可以将 cat 和 grep 两个命令用管道组合在一起
+```
+cat /etc/passwd | grep 'root'
+```
+过滤出 /etc 目录中名字包含 ssh 的目录(不包括子目录)
+```
+ls /etc | grep 'ssh'
+```
+
+
 ## Vim
 
 vim filename进入vim模式.
