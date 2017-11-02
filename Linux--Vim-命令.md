@@ -151,6 +151,12 @@ cat /etc/passwd | grep 'root'
 ls /etc | grep 'ssh'
 ```
 
+## 重定向
+可以使用 > 或 < 将命令的输出重定向到一个文件中
+```
+echo 'Hello World' > ~/test.txt
+```
+
 
 ## Vim
 
