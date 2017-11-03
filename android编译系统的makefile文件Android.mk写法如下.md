@@ -190,9 +190,21 @@ LOCAL_SRC_FILES :=$(call all-java-files-under, src) \
 ```
 (13)添加jni
 ```
-LOCAL_JNI_SHARED_LIBRARIES := libtest  
+LOCAL_JNI_SHARED_LIBRARIES := libupdate 
 include $(call all-makefiles-under,$(LOCAL_PATH))  
-LOCAL_JNI_SHARED_LIBRARIES := libtest 就是把so文件放到apk文件里的libs/armeabi里
+LOCAL_JNI_SHARED_LIBRARIES := libupdate 就是把so文件放到apk文件里的libs/armeabi里
+```
+Project目录下创建jni文件夹,在jni文件里创建Android.mk,内容如下:
 
+```
+LOCAL_PATH := $(call my-dir)
+include $(CLEAR_VARS)
+LOCAL_MODULE    := libupdate
+LOCAL_MODULE_TAGS := optional
+LOCAL_C_INCLUDES := $(LOCAL_PATH)
+LOCAL_SRC_FILES := com_xxx_xxx_util_PatchUpdate.c
+LOCAL_SHARED_LIBRARIES := libz
+LOCAL_LDLIBS := -lz -llog
+include $(BUILD_SHARED_LIBRARY)
 ```
 
