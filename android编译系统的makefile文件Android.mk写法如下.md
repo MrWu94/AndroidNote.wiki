@@ -162,3 +162,6 @@ include $(call all-makefiles-under,$(LOCAL_PATH))
   # Build a static jar file.
   include $(BUILD_STATIC_JAVA_LIBRARY)
 ```
+(10)添加jar
+![image](https://user-images.githubusercontent.com/12311938/32358179-c526c904-c07e-11e7-9dc8-5af32ff61d1e.png)
+![image](https://user-images.githubusercontent.com/12311938/32358200-f02250ba-c07e-11e7-89bf-9086b1652590.png)
