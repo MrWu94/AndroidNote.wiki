@@ -188,4 +188,11 @@ LOCAL_AAPT_FLAGS := --auto-add-overlay --extra-packages android.support.xxxx
 LOCAL_SRC_FILES :=$(call all-java-files-under, src) \
 				src/com/xxx/xxx/xxx.aidl
 ```
+(13)添加jni
+```
+LOCAL_JNI_SHARED_LIBRARIES := libtest  
+include $(call all-makefiles-under,$(LOCAL_PATH))  
+LOCAL_JNI_SHARED_LIBRARIES := libtest 就是把so文件放到apk文件里的libs/armeabi里
+
+```
 
