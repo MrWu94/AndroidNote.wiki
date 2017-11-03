@@ -171,3 +171,14 @@ xsocket jackson-mapper logging jackson-core javatar log4j这几个只是名字�
 xsocket:lib/xSocket-2.8.14.jar 引用的是lib目录中的xSocket-2.8.14.jar。
 
 还要注意的是 := 不要写成了+=了哦。
+
+(11)资源文件是单独由AAPT编译的，而基本做法是把所有引用到的Jar包里的R.java合成一个R.java，再放入一些需要引用的路径下
+```
+LOCAL_RESOURCE_DIR := \
+    $(LOCAL_PATH)/res
+    
+```
+
+LOCAL_AAPT_FLAGS := --auto-add-overlay --extra-packages android.support.xxxx
+--extra-packages android.support.xxxx这一句的意思是说在out生成的包里面形成一个/src/android/support/xxxx的路径，把R.java放进去，这样代码里import android.support.xxxx.R就能找得到了。
+
