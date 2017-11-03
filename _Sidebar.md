@@ -82,6 +82,8 @@
 
 - [RxJava 中 flatMap 和 concatMap 有什么区别？](https://github.com/AndroidPreView/AndroidNote/wiki/RxJava-%E4%B8%AD-flatMap-%E5%92%8C-concatMap-%E6%9C%89%E4%BB%80%E4%B9%88%E5%8C%BA%E5%88%AB%EF%BC%9F)
 
+- [android编译系统的makefile文件Android.mk写法](https://github.com/AndroidPreView/AndroidNote/wiki/android%E7%BC%96%E8%AF%91%E7%B3%BB%E7%BB%9F%E7%9A%84makefile%E6%96%87%E4%BB%B6Android.mk%E5%86%99%E6%B3%95%E5%A6%82%E4%B8%8B)
+
 ## 计算机网络原理
 
 - [Socket-怎样三次握手，怎样保持长连接](https://github.com/AndroidPreView/AndroidNote/wiki/Socket-%E6%80%8E%E6%A0%B7%E4%B8%89%E6%AC%A1%E6%8F%A1%E6%89%8B%EF%BC%8C%E6%80%8E%E6%A0%B7%E4%BF%9D%E6%8C%81%E9%95%BF%E8%BF%9E%E6%8E%A5)
