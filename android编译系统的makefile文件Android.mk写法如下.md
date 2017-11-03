@@ -182,3 +182,10 @@ LOCAL_RESOURCE_DIR := \
 LOCAL_AAPT_FLAGS := --auto-add-overlay --extra-packages android.support.xxxx
 --extra-packages android.support.xxxx这一句的意思是说在out生成的包里面形成一个/src/android/support/xxxx的路径，把R.java放进去，这样代码里import android.support.xxxx.R就能找得到了。
 
+(12)添加aidl
+```
+
+LOCAL_SRC_FILES :=$(call all-java-files-under, src) \
+				src/com/xxx/xxx/xxx.aidl
+```
+
