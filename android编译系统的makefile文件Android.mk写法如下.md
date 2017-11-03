@@ -165,3 +165,9 @@ include $(call all-makefiles-under,$(LOCAL_PATH))
 (10)添加jar
 ![image](https://user-images.githubusercontent.com/12311938/32358179-c526c904-c07e-11e7-9dc8-5af32ff61d1e.png)
 ![image](https://user-images.githubusercontent.com/12311938/32358200-f02250ba-c07e-11e7-89bf-9086b1652590.png)
+
+xsocket jackson-mapper logging jackson-core javatar log4j这几个只是名字，可以随便取。LOCAL_PREBUILT_STATIC_JAVA_LIBRARIES后面才是真正其作用的地方。如：
+
+xsocket:lib/xSocket-2.8.14.jar 引用的是lib目录中的xSocket-2.8.14.jar。
+
+还要注意的是 := 不要写成了+=了哦。
