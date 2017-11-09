@@ -1,78 +1,79 @@
 最近用到 onNewIntent，对它的调用时机一直存疑，google 了一下，搜到了几个结果都是说 onNewIntent() –> onRestart() –> onStart()，而 android 开发者官网 上只提到 onNewIntent() –> onResume()。在我的例子中，调用 onNewIntent 后并没有进入到 onRestart() 和 onStart() 中。于是在 BaseActivity 中重写了所有生命周期函数，加入了 Log。代码如下所示：
 
 ```java
-private String TAG;
+public abstract class BaseActivity extends AppCompatActivity {
 
-protected String getTAG() {
-    return TAG;
-}
 
-protected void setTAG() {
-    this.TAG = this.getClass().getSimpleName();
-}
-
-////////////////////////////////////////////////
-// lifecycle
-
-@Override
-protected void onCreate(Bundle savedInstanceState) {
-    setTAG();
-    LogUtil.d(getTAG(), "--onCreate--");
-
-    super.onCreate(savedInstanceState);
-    setContentView(getLayoutResId());
-    ButterKnife.bind(this);
-
-    getBundleData();
-    initViews();
-
-    initData();
-
-   
-}
-
-@Override
-protected void onNewIntent(Intent intent) {
-    LogUtil.d(getTAG(), "--onNewIntent--");
-    super.onNewIntent(intent);
-}
-
-@Override
-protected void onRestart() {
-    LogUtil.d(getTAG(), "--onRestart--");
-    super.onRestart();
-}
-
-@Override
-protected void onStart() {
-    LogUtil.d(getTAG(), "--onStart--");
-    super.onStart();
-}
-
-@Override
-protected void onResume() {
-    LogUtil.d(getTAG(), "--onResume--");
-    super.onResume();
-}
-
-@Override
-protected void onPause() {
-    LogUtil.d(getTAG(), "--onPause--");
-    super.onPause();
-}
-
-@Override
-protected void onStop() {
-    LogUtil.d(getTAG(), "--onStop--");
-    super.onStop();
-}
-
-@Override
-protected void onDestroy() {
-    LogUtil.d(getTAG(), "--onDestroy--");
-    super.onDestroy();
+    public final String TAG = getClass().getSimpleName();
     
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+
+        Log.d(TAG, "onCreate: ");
+
+        super.onCreate(savedInstanceState);
+        setContentView(getLayoutResId());
+      
+        initViews();
+
+        initData();
+
+
+    }
+
+    public abstract int getLayoutResId();
+
+    public void initViews() {
+    }
+
+    public void initData() {
+    }
+
+    @Override
+    protected void onNewIntent(Intent intent) {
+        Log.d(TAG, "onNewIntent: ");
+        super.onNewIntent(intent);
+    }
+
+    @Override
+    protected void onRestart() {
+        Log.d(TAG, "onRestart: ");
+        super.onRestart();
+    }
+
+    @Override
+    protected void onStart() {
+        Log.d(TAG, "onStart: ");
+        super.onStart();
+    }
+
+    @Override
+    protected void onResume() {
+        Log.d(TAG, "onResume: ");
+        super.onResume();
+    }
+
+    @Override
+    protected void onPause() {
+        Log.d(TAG, "onPause: ");
+        super.onPause();
+    }
+
+    @Override
+    protected void onStop() {
+        Log.d(TAG, "onStop: ");
+        super.onStop();
+    }
+
+    @Override
+    protected void onDestroy() {
+        Log.d(TAG, "onDestroy: ");
+        super.onDestroy();
+
+    }
 }
+
 ```
 
 ![image](https://user-images.githubusercontent.com/12311938/32584549-cd31dc10-c533-11e7-9514-d248ebb6468a.png)
