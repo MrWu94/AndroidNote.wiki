@@ -291,6 +291,8 @@ android {
 
 具体查看：https://github.com/meili/ThinRPlugin
 
+先使用resGuard优化，在使用redex优化效果可能优化更好[redex字节码优化](https://github.com/facebook/redex)
+
 
 参考：
 
