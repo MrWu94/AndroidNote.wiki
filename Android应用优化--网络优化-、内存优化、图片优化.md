@@ -119,3 +119,8 @@ Notes::Google Play不接受没有经过zipalign的APK。
 ```
 <service android:name=".PlaybackService"         android:process=":background" />
 ```
+
+## App启动阶段为避免在主线程创建线程池的资源消耗）使用的话务必加上优先级的设置。
+```java
+Process.setThreadPriority(Process.THREAD_PRIORITY_BACKGROUND);
+```
