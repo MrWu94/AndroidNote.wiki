@@ -85,4 +85,7 @@ public abstract class BaseActivity extends AppCompatActivity {
 如果 A 不在栈顶，此时它处于 A.onStop() 状态，当再次启动时，调用顺序依次是 [A.onStop()] –> A.onNewIntent() –> A.onRestart() –> A.onStart() –> A.onResume()。A 的 launchMode 只能是 singleTask。google 到的其它大多文章描述的是这种情况。
 
 
+
+
+
 参考：http://baurine.github.io/2015/12/26/android_onnewintent.html
