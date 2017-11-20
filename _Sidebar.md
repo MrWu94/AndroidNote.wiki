@@ -95,6 +95,8 @@
 
 - [IP地址](https://github.com/AndroidPreView/AndroidNote/wiki/IP%E5%9C%B0%E5%9D%80)
 
+- [Android studio常用快捷键](https://github.com/AndroidPreView/AndroidNote/wiki/Android-studio%E5%B8%B8%E7%94%A8%E5%BF%AB%E6%8D%B7%E9%94%AE%E5%A4%87%E5%BF%98)
+
 ## 数据库
 
 - [数据库 索引](https://github.com/AndroidPreView/AndroidNote/wiki/%E6%95%B0%E6%8D%AE%E5%BA%93-%E7%B4%A2%E5%BC%95)
