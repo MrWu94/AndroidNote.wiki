@@ -1,6 +1,6 @@
 ```
 LayoutInflater inflater = LayoutInflater.from(getContext());
-    inflater.inflate(R.layout.view_with_merge_tag, this);
+inflater.inflate(R.layout.view_with_merge_tag, this);
 ```
 
 1.1 root不为null，attachToRoot为true
