@@ -86,6 +86,8 @@
 
 - [Andoroid onNewIntent的调用时机](https://github.com/AndroidPreView/AndroidNote/wiki/Android-onNewIntent%E8%B0%83%E7%94%A8%E6%97%B6%E6%9C%BA)
 
+-[深入理解LayoutInflater.inflate()的参数](https://github.com/AndroidPreView/AndroidNote/wiki/LayoutInflater%E4%B8%ADinflate%E6%96%B9%E6%B3%95%E4%B8%A4%E4%B8%AA%E5%8F%82%E6%95%B0%E5%92%8C%E4%B8%89%E4%B8%AA%E5%8F%82%E6%95%B0%E7%9A%84%E5%8C%BA%E5%88%AB)
+
 
 ## 计算机网络原理
 
