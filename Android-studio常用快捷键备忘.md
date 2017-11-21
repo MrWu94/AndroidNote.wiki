@@ -12,4 +12,4 @@
 
 7、快速查看定义（Quick Definition Lookup）快捷键：Alt + Space / Cmd + Y(OS X)、Ctrl + Shift + I(Windows/Linux)
 
-8、布局合并ctrl+shift+alt+I
+8、布局合并ctrl+shift+alt+T
