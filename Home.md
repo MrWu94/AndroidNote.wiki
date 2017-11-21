@@ -84,6 +84,8 @@
 
 [Android studio常用快捷键](https://github.com/AndroidPreView/AndroidNote/wiki/Android-studio%E5%B8%B8%E7%94%A8%E5%BF%AB%E6%8D%B7%E9%94%AE%E5%A4%87%E5%BF%98)
 
+[深入理解LayoutInflater.inflate()的参数](https://github.com/AndroidPreView/AndroidNote/wiki/LayoutInflater%E4%B8%ADinflate%E6%96%B9%E6%B3%95%E4%B8%A4%E4%B8%AA%E5%8F%82%E6%95%B0%E5%92%8C%E4%B8%89%E4%B8%AA%E5%8F%82%E6%95%B0%E7%9A%84%E5%8C%BA%E5%88%AB)
+
 ## 计算机网络原理
 
 [Socket-怎样三次握手，怎样保持长连接](https://github.com/AndroidPreView/AndroidNote/wiki/Socket-%E6%80%8E%E6%A0%B7%E4%B8%89%E6%AC%A1%E6%8F%A1%E6%89%8B%EF%BC%8C%E6%80%8E%E6%A0%B7%E4%BF%9D%E6%8C%81%E9%95%BF%E8%BF%9E%E6%8E%A5)
