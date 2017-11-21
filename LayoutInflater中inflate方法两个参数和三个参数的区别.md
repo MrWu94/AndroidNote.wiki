@@ -1,3 +1,8 @@
+```
+LayoutInflater inflater = LayoutInflater.from(getContext());
+    inflater.inflate(R.layout.view_with_merge_tag, this);
+```
+
 1.1 root不为null，attachToRoot为true
 当root不为null，attachToRoot为true时，表示将resource指定的布局添加到root中，添加的过程中resource所指定的的布局的根节点的各个属性都是有效的。
 
