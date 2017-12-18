@@ -147,10 +147,10 @@ ssserver -c /etc/shadowsocks.json -d start
 
      然后systemctrl firewall restart。重启防火墙，端口就添加到防火墙的白名单中啦。这个时候就能科学上网啦，同时，其他的端口如果需要通过防火墙的白名单，也都是通过这里添加。
 
-使用锐速进行加速
+## 使用锐速进行加速
 如果没有对服务器进行优化的话，代理的速度可能不是很理想，我们可以安装以下锐速进行加速，具体如下：
 
-## 执行如下命令：
+ 执行如下命令：
 ```
 wget -N --no-check-certificate \
 https://raw.githubusercontent.com/91yun/serverspeeder/master/serverspeeder-all.sh \
