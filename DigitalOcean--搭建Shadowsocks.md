@@ -150,12 +150,34 @@ ssserver -c /etc/shadowsocks.json -d start
 ## 使用锐速进行加速
 如果没有对服务器进行优化的话，代理的速度可能不是很理想，我们可以安装以下锐速进行加速，具体如下：
 
- 执行如下命令：
+## 更换CentOS内核(Debian跳过此步骤):
 ```
-wget -N --no-check-certificate \
-https://raw.githubusercontent.com/91yun/serverspeeder/master/serverspeeder-all.sh \
-&& bash serverspeeder-all.sh
+rpm -ivh http://soft.91yun.org/ISO/Linux/CentOS/kernel/kernel-3.10.0-229.1.2.el7.x86_64.rpm --force
 ```
+查看是否成功:
+```
+rpm -qa | grep kernel
+```
+重启:
+```
+reboot
+```
+查看当前内核:
+```
+uname -r
+```
+## 安装锐速
+```
+wget -N --no-check-certificate https://raw.githubusercontent.com/91yun/serverspeeder/master/serverspeeder-all.sh && bash serverspeeder-all.sh
+```
+可能会提示内核版本问题，选择一个最接近的版本即可
+
+如需要卸载锐速:
+```
+chattr -i /serverspeeder/etc/apx* && /serverspeeder/bin/serverSpeeder.sh uninstall -f
+```
+
+
 
 https://www.digitalocean.com/community/questions/ssh-connect-to-host-port-22-operation-timed-out
 
