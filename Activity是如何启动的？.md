@@ -346,3 +346,5 @@ static public Application newApplication(Class<?> clazz, Context context)
 ```
 
 而且通过反射拿到Application对象之后，直接调用attach()，所以attach()调用是在onCreate()之前的。
+
+参考：http://blog.csdn.net/zhaokaiqiang1992/article/details/49428287#%E4%B8%80%E4%B8%AAapp%E7%9A%84%E7%A8%8B%E5%BA%8F%E5%85%A5%E5%8F%A3%E5%88%B0%E5%BA%95%E6%98%AF%E4%BB%80%E4%B9%88
