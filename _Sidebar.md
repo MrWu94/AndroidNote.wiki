@@ -92,6 +92,8 @@
 
 - [Activity启动流程调用栈分析](https://github.com/AndroidPreView/AndroidNote/wiki/Activity启动流程调用栈分析)
 
+- [Activity四大组件的管理方式](https://github.com/AndroidPreView/AndroidNote/wiki/Android%E5%9B%9B%E5%A4%A7%E7%BB%84%E4%BB%B6%E4%B9%8BActivity--%E7%AE%A1%E7%90%86%E6%96%B9%E5%BC%8F)
+
 
 ## 计算机网络原理
 
