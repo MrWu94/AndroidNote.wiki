@@ -278,6 +278,12 @@ Instrumentation.callActivityOnCreate
 Activity.performCreate
 Activity.onCreate
 ```
+ActivityRecord并没有继承于Binder。 但ActivityRecord的成员变量appToken的数据类型为Token，Token继承于IApplicationToken.Stub。
+
+appToken：system_server进程通过调用scheduleLaunchActivity()将appToken传递到App进程，
+
+调用createActivityContext()，保存到ContextImpl.mActivityToken
+调用activity.attach()，保存到Activity.mToken；
 
 Start 和 Resume
 在Activity.onCreate执行完成之后，ActivityThread.performLaunchActivity方法会继续发起Activity的onStart和onResume。
