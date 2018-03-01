@@ -125,6 +125,8 @@
 
 - [Java的双亲委派模型](https://github.com/AndroidPreView/AndroidNote/wiki/Java%E5%8F%8C%E4%BA%B2%E5%A7%94%E6%B4%BE%E6%A8%A1%E5%9E%8B)
 
+- [java枚举](https://github.com/AndroidPreView/AndroidNote/wiki/Java-%E6%9E%9A%E4%B8%BE)
+
 ##  面试
 
 - [Android-面试一些问题](https://github.com/AndroidPreView/AndroidNote/wiki/Android-%E9%9D%A2%E8%AF%95%E4%B8%80%E4%BA%9B%E9%97%AE%E9%A2%98)
