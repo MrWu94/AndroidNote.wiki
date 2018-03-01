@@ -31,11 +31,12 @@ equals() ：判断是否为同一个对象。
 
 ```java
 enum Color { RED, GREEN, BLUE }
-使用Color.RED获取到的是对象 Color RED，Color.RED.Name()获取到的是这个实例对象的名字，Color.RED.ordinal()：返回实例声明时的次序，从0开始。
+// 使用Color.RED获取到的是对象 Color RED，Color.RED.Name()获取到的是这个实例对象的名字，Color.RED.ordinal()：返回实例声明时的次序，从0开始。
 enum Color { RED, GREEN, BLUE, }
 enum Color { RED, GREEN, BLUE; }
 ```
-switch 状态机
+
+##　switch 状态机
 我们经常使用switch语句来写状态机。JDK7以后，switch已经支持 int、char、String、enum 类型的参数。这几种类型的参数比较起来，使用枚举的switch代码更具有可读性。
 
 ```java
