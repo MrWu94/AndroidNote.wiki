@@ -1,6 +1,9 @@
 1、枚举不能继承
+
 2、枚举的构造函数必须是private
+
 3、，在Java中定义常量都是public static final TYPE a; 这样的形式。有了枚举，你可以将有关联关系的常量组织起来，使代码更加易读、安全，并且还可以使用枚举提供的方法。
+
 4、每个枚举对象都是static final的类对象。
 
 ## 枚举的方法
@@ -37,8 +40,7 @@ switch 状态机
 
 ```java
 enum Signal {RED, YELLOW, GREEN}
-```
-```java
+
 public static String getTrafficInstruct(Signal signal) {
     String instruct = "信号灯故障";
     switch (signal) {
